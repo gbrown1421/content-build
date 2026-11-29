@@ -2333,6 +2333,153 @@ Which one is giving you trouble? Comment A or B.
 
 ---
 
+★ **SUNDAY REVIEW 2026-11-29 — entries 7–13 Dec.** UGH has a row on every day, 7–13 Dec. **Every one is a type-only card again, with no photograph.** Checked 29 Nov in `ugh_moment_pool`: no approved moment photo leaves its 90-day lock before 20 Dec (`snack-explosion-in-the-back-seat`), then 21, 23, 25, 27, 28 and 30 Dec. So the week alternates Comment poll (12:00) and Question post (11:00), the same as last week. All seven rows are `builder`.
+
+## MON 7 DEC 12:00 · COMMENT POLL — THE WINDSHIELD vs THE STEERING WHEEL
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE WINDSHIELD**, letter **B** above **THE STEERING WHEEL**. Nothing else on the card.
+
+**Poll options:** `A — The windshield` · `B — The steering wheel`
+
+**HEADLINE:** WHICH ONE MAKES<br>YOU LATE?
+
+**CAPTION (Facebook)**
+```
+Monday morning in December. You are already running five minutes behind.
+
+A — the windshield. Frosted over, and the scraper is in the other car.
+B — the steering wheel. So cold you drive with your sleeves pulled over your hands.
+
+Which one got you this morning? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## TUE 8 DEC 11:00 · QUESTION POST — What's your one thing this week
+**TYPE ONLY — no photograph.** UGH styling. Push Through It band (red).
+
+**HEADLINE:** WHAT'S YOUR ONE<br>THING THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+Not the whole list. Just one thing.
+
+The one that would make the rest of the week easier if it were done. The appointment. The email. The box in the hall that has to go back to the store.
+
+What's yours? Tell us below. Saying it out loud counts as starting.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## WED 9 DEC 12:00 · COMMENT POLL — THE BATTERIES vs THE INSTRUCTIONS
+**FB comment poll. TYPE ONLY.** UGH styling, purple divider. Express Yourself band (purple).
+
+**Card:** letter **A** above **THE BATTERIES**, letter **B** above **THE INSTRUCTIONS**. Nothing else on the card.
+
+**Poll options:** `A — The batteries` · `B — The instructions`
+
+**HEADLINE:** WHICH ONE STOPS<br>THE WHOLE THING?
+
+**CAPTION (Facebook)**
+```
+Putting a gift together. Two ways it stops before it starts.
+
+A — the batteries. Not included, and the store closed an hour ago.
+B — the instructions. Twelve pictures, no words, and a bag of screws left over at the end.
+
+Which one gets you every year? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## THU 10 DEC 11:00 · QUESTION POST — Who showed up for you this year
+**TYPE ONLY — no photograph.** UGH styling. Grow Through It band (blue).
+
+**HEADLINE:** WHO SHOWED UP<br>FOR YOU THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+Somebody showed up this year.
+
+The neighbor who brought your trash cans back in. The friend who called at exactly the right time. The coworker who covered for you and never asked why.
+
+Who was yours? Tag them or tell us below. They should hear it.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## FRI 11 DEC 12:00 · COMMENT POLL — THE OFFICE PARTY vs THE GIFT SWAP
+**FB comment poll. TYPE ONLY.** UGH styling, red divider. Push Through It band (red).
+
+**Card:** letter **A** above **THE OFFICE PARTY**, letter **B** above **THE GIFT SWAP**. Nothing else on the card.
+
+**Poll options:** `A — The office party` · `B — The gift swap`
+
+**HEADLINE:** WHICH ONE IS<br>HARDER?
+
+**CAPTION (Facebook)**
+```
+Friday in December. Two traditions that are harder than they look.
+
+A — the office party. Small talk with someone from another department you have only ever emailed.
+B — the gift swap. Twenty-dollar limit, and you drew the one person you have never actually met.
+
+Which one are you getting through this year? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SAT 12 DEC 11:00 · QUESTION POST — The holiday story your family still tells
+**TYPE ONLY — no photograph.** UGH styling. Express Yourself band (purple).
+
+**HEADLINE:** WHAT'S THE STORY YOUR<br>FAMILY STILL TELLS?
+
+**CAPTION (Facebook)**
+```
+Every family has one.
+
+The year the tree came down in the middle of dinner. The year somebody left the pie on the roof of the car. The year the power went out and nobody really minded.
+
+What's yours? Tell us below. The ones that went wrong are always the ones that get told.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## SUN 13 DEC 12:00 · COMMENT POLL — THE COOKIES vs THE CARDS
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE COOKIES**, letter **B** above **THE CARDS**. Nothing else on the card.
+
+**Poll options:** `A — The cookies` · `B — The cards`
+
+**HEADLINE:** WHICH ONE IS STILL<br>ON THE COUNTER?
+
+**CAPTION (Facebook)**
+```
+Sunday to-do list, December edition.
+
+A — the cookies. Three batches planned. One made it out of the oven in one piece.
+B — the cards. The stamps are bought. The addresses are somewhere.
+
+Which one is still waiting at your house? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
 ## Open — needs Glenn
 
 1. **OpenAI key for `fable`** — the only thing between Meet Pip and Friday 08:00.

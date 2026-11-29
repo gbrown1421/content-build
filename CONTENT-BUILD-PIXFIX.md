@@ -2236,6 +2236,172 @@ Order: https://pixfixstudio.com/order.html
 
 ---
 
+★ **SUNDAY REVIEW 2026-11-29 — entries 7–13 Dec.** Every picture is a named file in `media_assets` under `studio-canon/`. Every single-angle file below has never appeared anywhere in this file before, except Max's and Mabel's master reference, Saucer's front and the files that make up each full sheet. Bea Mercer has no rear three-quarter right in the library, so Bea is used for a single angle only, never for a full sheet. The speeds on Thursday were re-read from the live order page on 29 Nov: Standard 120 hr, Priority 72 hr, Rush 24 hr.
+
+## MON 7 DEC 12:00 · CAROUSEL 5 slides · Three steps of one turn
+**PixFix styling.** Library assets only. One character: Max. **The cover says three, and slides 2, 3 and 4 are the three.**
+
+| Slide | Picture | Text |
+|---|---|---|
+| 1 | `studio-canon/max/master-reference-acf5d302.png` | THREE STEPS OF ONE TURN |
+| 2 | `studio-canon/max/three-quarter-left-4c4cf88e.png` | A quarter turn to the left. |
+| 3 | `studio-canon/max/left-profile-268d0ec5.png` | All the way to the side. |
+| 4 | `studio-canon/max/rear-three-quarter-left-61da5ac5.png` | Turning away. Half the back, half the side. |
+| 5 | All eight `studio-canon/max/` angle files as one sheet | Same character at every step. Eight angles plus the full sheet, from $129. |
+
+**CAPTION (Facebook)**
+```
+Three steps of one turn.
+
+Max starts with a quarter turn to the left, then goes all the way to the side, then keeps turning until it is mostly the back. The colors, the proportions and the details stay the same at every step. That is the whole point of a turnaround.
+
+This is Max. Eight angles and the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## TUE 8 DEC 17:00 · STATIC — Turnaround of the week — the three-quarter right
+**PixFix styling.** Library assets only. `studio-canon/pip-whittaker/three-quarter-right-f2794b55.png`, full bleed.
+
+**HEADLINE:** HALFWAY BETWEEN<br>FRONT AND SIDE.
+
+**CAPTION (Facebook)**
+```
+The three-quarter sits halfway between the front and the side. It shows the face and the depth of a character at the same time, which is why so much character art is drawn from it.
+
+Every PixFix set has one on each side.
+
+This is Pip Whittaker, three-quarter right.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## WED 9 DEC 18:00 · REEL — One picture, all the way around
+**PixFix styling.** Library assets only, no generation. **This reel SPEAKS.** The narrator is picked at random by `content-kit/pixfix/say.mjs`. One character the whole way: MABEL MAYHEW.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | `studio-canon/mabel-mayhew/master-reference-cac8230d.png` | ONE PICTURE IN | `This is Mabel. Everything starts with one picture.` |
+| 4–12s | `studio-canon/mabel-mayhew/front-6a91feaf.png` → `studio-canon/mabel-mayhew/three-quarter-left-93975fc8.png` → `studio-canon/mabel-mayhew/left-profile-a4216acd.png` → `studio-canon/mabel-mayhew/rear-three-quarter-left-6c3f5f1f.png` | *(nothing — the voice carries it)* | `We build the front, then turn Mabel to the left, one angle at a time.` |
+| 12–17s | `studio-canon/mabel-mayhew/rear-69e62092.png` → `studio-canon/mabel-mayhew/rear-three-quarter-right-1377b2f4.png` → `studio-canon/mabel-mayhew/right-profile-8617b8e6.png` → `studio-canon/mabel-mayhew/three-quarter-right-9e88ce4a.png` | AND BACK AROUND | `The back, then around the right side to the front.` |
+| 17–21s | All eight `studio-canon/mabel-mayhew/` angle files as one sheet | 8 ANGLES · 9 FILES | `Eight angles, the full sheet, no watermark.` |
+| 21–24s | PixFix brand card | FROM $129 · PIXFIXSTUDIO.COM | `From a hundred and twenty-nine dollars.` |
+
+**46 spoken words. 24s allows 55.** Beat by beat it is 8 / 15 / 10 / 7 / 6, against budgets of 9.2 / 18.4 / 11.5 / 9.2 / 6.9.
+
+**CAPTION (Facebook)**
+```
+Everything starts with one picture.
+
+From it we build the front, then turn Mabel to the left one angle at a time, then the back, then around the right side to the front again. The full sheet puts all eight angles on one page.
+
+Nine files, no watermark. This is Mabel Mayhew.
+
+From $129. Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## THU 10 DEC 12:00 · CAROUSEL 5 slides · Got a deadline before the holidays?
+**PixFix styling.** Library assets only. One character: Saucer. **The cover says three, and slides 2, 3 and 4 are the three.** Speeds re-read on the live order page 29 Nov: 120 hr / 72 hr / 24 hr.
+
+| Slide | Picture | Text |
+|---|---|---|
+| 1 | `studio-canon/saucer/master-reference-212fb308.png` | GOT A DEADLINE BEFORE THE HOLIDAYS? THREE SPEEDS. |
+| 2 | `studio-canon/saucer/three-quarter-left-faf2dc57.png` | Standard. Five days. |
+| 3 | `studio-canon/saucer/left-profile-d9e1e079.png` | Priority. Three days. |
+| 4 | `studio-canon/saucer/front-059058fa.png` | Rush. Twenty-four hours. |
+| 5 | All eight `studio-canon/saucer/` angle files as one sheet | The same nine files at every speed. No watermark, from $129. |
+
+**CAPTION (Facebook)**
+```
+Got a deadline before the holidays?
+
+Every PixFix order comes back with the same nine files. The only thing you choose is how fast. Standard is five days. Priority is three. Rush is twenty-four hours.
+
+Eight angles plus the full sheet, no watermark, whichever you pick.
+
+This is Saucer.
+
+From $129. Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## FRI 11 DEC 17:00 · STATIC — Turnaround of the week — the back
+**PixFix styling.** Library assets only. `studio-canon/bea-mercer/rear-4488c36c.png`, full bleed.
+
+**HEADLINE:** THE SIDE NOBODY<br>DRAWS FIRST.
+
+**CAPTION (Facebook)**
+```
+Almost nobody draws a character from the back first. So when someone finally needs the back, there usually isn't one.
+
+Every PixFix set includes it: the back, plus a rear three-quarter on each side.
+
+This is Bea Mercer, from the back.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## SAT 12 DEC 12:00 · COMMENT POLL — Does the look change with the seasons?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **SAME LOOK ALL YEAR**. Right half: letter **B** above **THERE'S A WINTER VERSION**. Nothing else on the card.
+
+**Poll options:** `A — Same look all year` · `B — There's a winter version`
+
+**CAPTION (Facebook)**
+```
+Quick one for anyone with an original character. Does the look change with the seasons?
+
+A — same look all year. That outfit IS the character.
+B — there's a winter version. Coat, scarf, the works.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 13 DEC 17:00 · STATIC — Turnaround of the week — the three-quarter left
+**PixFix styling.** Library assets only. `studio-canon/dottie-raines/three-quarter-left-74a9b1b2.png`, full bleed.
+
+**HEADLINE:** THE LEFT SIDE,<br>DRAWN ON ITS OWN.
+
+**CAPTION (Facebook)**
+```
+A character's left side is not just the right side flipped over. A part in the hair, a pocket, a strap: something always sits on one side only.
+
+So in a PixFix set, the left side gets its own angles: three-quarter left, left profile and rear three-quarter left.
+
+This is Dottie Raines, three-quarter left.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
 ## Open — needs Glenn
 
 1. **Delete the Wed "winner delivered" post** from PixFix FB and IG. It states a winner who does

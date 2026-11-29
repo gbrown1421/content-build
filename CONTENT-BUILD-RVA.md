@@ -2347,6 +2347,183 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
 
 ---
 
+★ **SUNDAY REVIEW 2026-11-29 — entries 7–13 Dec.** Two photo slots this week, both named files in `media_assets`, both downloaded from the RVA media host and viewed on 29 Nov, and neither appears anywhere earlier in this file. Left out after viewing: `FCO_WIN_st-peters-winter.jpg` (snow in St. Peter's Square, which contradicts "mild" and invents a canal in the square), `DEN_WIN_union-station.jpg` (rendered sign reads "TRAVEL 69 TRAIN"), `MIA_SUM_art-deco.jpg` (garbled hotel sign), `CHS_SUM_waterfront promenade.jpg` (summer flowers and shorts, wrong for a high-fifties December), `LAS_SUM_resort pool.jpg` (swimming contradicts "cool and sunny"), `CUN_FAL_cenote-ik-kil.jpg` and `MBJ_FAL_rose-hall-house.jpg` (autumn leaves and pumpkins), `TPA_SPR_riverwalk-spring.jpg` (pink blossom trees read as spring). Every other photo slot this week is type only. Destination lines are from `DESTINATION-LINES.md`, verbatim or cut down. No fares anywhere. Story poll `.txt` drop files are not written by this run, for the same reason as last week: `rva/build-poll-dropfiles.mjs` still writes both files, and the split in charter §2c-1 is not built.
+
+## MON 7 DEC 07:30 · STORY POLL — THE SOUVENIR *(Instagram only)*
+- **Question:** Coming home from a trip: bring back a souvenir, or just the photos?
+- **A:** A souvenir · **B:** Just the photos
+- **Background:** title **THE SOUVENIR**, line **A souvenir, or just the photos?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## MON 7 DEC 18:00 · REEL 30s — Destination review: Aruba
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **39 spoken words. 30s allows 69.** Lines are the Aruba winter and spring entries in `DESTINATION-LINES.md`, cut down. Picture viewed 29 Nov: pastel gabled buildings on a harbor, palms, café umbrellas, boats, and beds of tropical flowers in the foreground, with no readable text in frame. The flowers are year-round tropical plants, not a spring cue. Nothing in the reel names the town or the street.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–8s | `rva/heroes/AUA_SPR_floral-gardens.jpg` | ARUBA | `Winter is Aruba's high season.` |
+| 8–15s | `rva/heroes/AUA_SPR_floral-gardens.jpg`, slow pan | DRY, BREEZY, MID-EIGHTIES | `Dry, breezy, mid-eighties, and it barely rains.` |
+| 15–23s | Navy type card | THEN SPRING | `It stays dry and breezy into spring. The crowds thin and the water stays warm.` |
+| 23–30s | RVA brand card | WE CHECK RIC EVERY MORNING | `It is one of twenty-three places we watch from Richmond, every morning.` |
+
+**CAPTION (Facebook)**
+```
+Winter is Aruba's high season. Dry, breezy, mid-eighties, and it barely rains.
+
+It stays dry and breezy into spring, when the winter crowds thin and the water stays warm.
+
+It is one of 23 destinations we watch from Richmond.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## TUE 8 DEC 12:00 · CAROUSEL 5 cards — Three European cities for a quiet January
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Rome, Lisbon and Dublin winter entries in `DESTINATION-LINES.md`, verbatim. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE EUROPEAN CITIES FOR A QUIET JANUARY |
+| 2 | Navy type card | Rome is mild and quiet in winter. Shorter lines at the Vatican and the Colosseum. |
+| 3 | Navy type card | Lisbon is mild and quiet in winter. The trams and the viewpoints are all yours. |
+| 4 | Navy type card | Dublin has short days and long evenings in winter. That's what the pubs and the live music are for. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Europe in January is a different trip. Fewer people, shorter lines, and the cities feel like themselves again.
+
+Rome is mild and quiet, with shorter lines at the Vatican and the Colosseum. In Lisbon, the trams and the viewpoints are all yours. And Dublin has short days and long evenings, which is what the pubs and the live music are for.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## WED 9 DEC 19:00 · QUESTION POST — First thing you do when you get home
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** FIRST THING YOU DO<br>WHEN YOU GET HOME?
+
+**CAPTION (Facebook)**
+```
+The bags are still in the car. The trip is officially over.
+
+Some people head straight for their favorite taco place. Some go right to bed. Some unpack everything before they sit down, and the rest of us leave the suitcase in the hall for a week.
+
+What's the first thing you do when you get back to Richmond? Tell us below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## THU 10 DEC 12:30 · REEL 20s — Twenty-three places, every morning
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **Type cards only, no photographs.** **30 spoken words. 20s allows 46.** Every place named is one of the 23 entries in `DESTINATION-LINES.md`. **The cover says 23, and the reel names six as examples, never as the list.**
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | Navy type card | 23 PLACES FROM RICHMOND | `We watch twenty-three places from Richmond.` |
+| 4–9s | Navy type card | ARUBA · CANCÚN · PUNTA CANA | `Beaches, like Aruba, Cancún and Punta Cana.` |
+| 9–14s | Navy type card | NEW YORK · LONDON · PARIS | `Big cities, like New York, London and Paris.` |
+| 14–20s | RVA brand card | CHECKED EVERY MORNING | `And we check every one of them every morning.` |
+
+**CAPTION (Facebook)**
+```
+We watch 23 places from Richmond.
+
+Beaches like Aruba, Cancún and Punta Cana. Big cities like New York, London and Paris. And plenty in between, from Nashville to Denver to Charleston.
+
+We check every one of them every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## FRI 11 DEC 08:00 · STORY POLL — THE COMPANY *(Instagram only)*
+- **Question:** Next trip: travel with a group, or go solo?
+- **A:** With a group · **B:** Solo
+- **Background:** title **THE COMPANY**, line **A group, or solo?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## FRI 11 DEC 17:30 · LOCAL IDENTITY — One more street
+**Navy type card, orange rule, with no photograph.** No fares anywhere. No neighborhood, house or event is named, so nothing has to be checked on the day.
+
+**HEADLINE:** ONE MORE<br>STREET.
+
+**CAPTION (Facebook)**
+```
+December in Richmond means piling into the car after dark to see the lights.
+
+The house with an inflatable on every inch of the lawn. The block that goes all out every single year. The display that is so much, you have to drive past it twice.
+
+And somebody in the back seat always says, "One more street."
+
+Which part of town does it best? Tell us below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SAT 12 DEC 10:00 · ROUTE CHECK — Fort Myers in December
+★ Route Check holds the Saturday 10:00 slot. No fare anywhere.
+
+**Picture:** `rva/heroes/RSW_SUM_fort-myers-beach.jpg`. Viewed 29 Nov: palms, white sand, blue and red umbrellas, people swimming, colorful beachfront restaurants, one hotel tower and a long pier with a gazebo, with no readable text and no seasonal cues. The caption does not name the beach or the pier.
+
+**HEADLINE:** FORT MYERS<br>IN DECEMBER
+
+**CAPTION (Facebook)**
+```
+Fort Myers is dry and in the seventies in winter, and spring training starts in late February.
+
+By March, it is warm, dry beach days and a calm, clear Gulf.
+
+We track 23 destinations out of Richmond, Fort Myers included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SUN 13 DEC 19:00 · CAROUSEL 5 cards — Three warm places for the week after Christmas
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Miami, Cancún and Orlando winter entries in `DESTINATION-LINES.md`, verbatim or cut down. Miami's Art Basel clause is cut, because early December will have passed. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE WARM PLACES FOR THE WEEK AFTER CHRISTMAS |
+| 2 | Navy type card | Winter is why people go to Miami. Dry, sunny, mid-seventies. |
+| 3 | Navy type card | Winter is Cancún's best weather. Dry, sunny, low eighties, and the sea is calm and clear. |
+| 4 | Navy type card | Orlando is mild in winter, in the seventies. The parks dress for the holidays, and January is quiet. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+The week after Christmas is made for getting out of town.
+
+Miami is dry, sunny and mid-seventies. Cancún has its best weather of the year: low eighties, with a calm, clear sea. And Orlando is in the seventies, with the parks still dressed for the holidays.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
 ## Open — needs Glenn
 
 1. **The newsletter subscribe URL.** It appears in every destination review. Not inventing one — `rvacheapflights.com/deals` is the deals page, not a signup.
