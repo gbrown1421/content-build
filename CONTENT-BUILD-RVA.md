@@ -2524,6 +2524,185 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-06 — entries 14–20 Dec.** Two photo slots this week, both named files in `media_assets`, neither appearing anywhere earlier in this file. Both were viewed on 6 Dec from the local copy at `rva-flight-src/RVAFlight-Web-1/media/rva/heroes/`, because **the RVA media host and the whole rvacheapflights.com site returned Railway's 404 "Application not found" on 6 Dec** (see Open item 5). Left out after viewing: `PLS_FAL_sapodilla-bay.jpg` (orange autumn leaves on the sand), `LAS_SPR_Bellagio fountains.jpg` (readable real casino signage), `MCO_SPR_universal-adventure.jpg` (garbled park sign), `DEN_SUM_red-rocks.jpg` (summer green and shorts, wrong for a Denver winter). Every other picture slot this week is type only. Destination lines are from `DESTINATION-LINES.md`, verbatim or cut down. No fares anywhere. Story poll `.txt` drop files are not written by this run, for the same reason as the last two weeks: `rva/build-poll-dropfiles.mjs` still writes both files, and the split in charter §2c-1 is not built.
+
+## MON 14 DEC 07:30 · STORY POLL — THE PLAN *(Instagram only)*
+- **Question:** On vacation: every day planned, or figure it out when you get there?
+- **A:** Every day planned · **B:** Figure it out
+- **Background:** title **THE PLAN**, line **Planned, or figure it out?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## MON 14 DEC 18:00 · REEL 30s — Destination review: Fort Lauderdale
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **40 spoken words. 30s allows 69.** Lines are the Fort Lauderdale winter and spring entries in `DESTINATION-LINES.md`, cut down. Picture viewed 6 Dec: a palm-lined brick waterfront walk, boats on a canal, yellow and orange buildings, café tables under blue umbrellas, and beds of tropical flowers, with no readable text in frame. The flowers are year-round tropical plants, not a spring cue. Nothing in the reel names the street. The on-screen text avoids "the seventies", which reads as a decade.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–8s | `rva/heroes/FLL_SUM_las-olas-shopping.jpg` | FORT LAUDERDALE | `Fort Lauderdale is mid-seventies and sunny in winter.` |
+| 8–15s | `rva/heroes/FLL_SUM_las-olas-shopping.jpg`, slow pan | STILL WARM ENOUGH TO SWIM | `And the water is still warm enough to swim.` |
+| 15–23s | Navy type card | THEN SPRING | `Spring is warm, dry and bright. The best beach weather before summer.` |
+| 23–30s | RVA brand card | WE CHECK RIC EVERY MORNING | `It is one of twenty-three places we watch from Richmond, every morning.` |
+
+**CAPTION (Facebook)**
+```
+Fort Lauderdale is mid-seventies and sunny in winter, and the water is still warm enough to swim.
+
+Spring is warm, dry and bright. The best beach weather before summer.
+
+It is one of 23 destinations we watch from Richmond.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## TUE 15 DEC 12:00 · CAROUSEL 5 cards — Three islands at their best in winter
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Turks and Caicos, Montego Bay and Aruba winter entries in `DESTINATION-LINES.md`, verbatim. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE ISLANDS AT THEIR BEST IN WINTER |
+| 2 | Navy type card | Turks and Caicos is dry and breezy in winter. Low eighties, and Grace Bay at its clearest. |
+| 3 | Navy type card | Montego Bay has its best weather in winter. Dry, breezy, mid-eighties. |
+| 4 | Navy type card | Winter is Aruba's high season. Dry, breezy, mid-eighties, and it barely rains. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Winter is when the islands are at their best.
+
+Turks and Caicos is dry and breezy, in the low eighties, with Grace Bay at its clearest. Montego Bay has its best weather of the year: dry, breezy, mid-eighties. And winter is Aruba's high season, when it barely rains.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## WED 16 DEC 19:00 · QUESTION POST — Best trip you took this year
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** BEST TRIP YOU TOOK<br>THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+The year is almost over, so let's hear it.
+
+The big one you saved up for. The weekend that came together at the last minute. The drive to see family that turned out better than anyone expected.
+
+What was your best trip of the year? Tell us below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## THU 17 DEC 12:30 · REEL 20s — Two cities that don't slow down for winter
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **Type cards only, no photographs.** **38 spoken words. 20s allows 46.** Lines are the Nashville and Chicago winter entries in `DESTINATION-LINES.md`, cut down. **The cover says two, and cards 2 and 3 are the two.**
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | Navy type card | TWO CITIES FOR WINTER | `Two cities that don't slow down for winter.` |
+| 4–10s | Navy type card | NASHVILLE | `Nashville is mild by most standards, and the music doesn't take the season off.` |
+| 10–16s | Navy type card | CHICAGO | `Chicago goes indoors. Museums, jazz clubs and deep-dish carry the cold months.` |
+| 16–20s | RVA brand card | CHECKED EVERY MORNING | `We check both every morning.` |
+
+**CAPTION (Facebook)**
+```
+Two cities that don't slow down for winter.
+
+Nashville is mild by most standards, and the music doesn't take the season off. Chicago goes indoors: museums, jazz clubs and deep-dish carry the cold months.
+
+We track 23 destinations out of Richmond, these two included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## FRI 18 DEC 08:00 · STORY POLL — THE RIDE *(Instagram only)*
+- **Question:** Getting to the airport: get a ride, or park it?
+- **A:** Get a ride · **B:** Park it
+- **Background:** title **THE RIDE**, line **Get a ride, or park it?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## FRI 18 DEC 17:30 · LOCAL IDENTITY — Who's driving you to the airport
+**Navy type card, orange rule, with no photograph.** No fares anywhere. No neighborhood, road or airport detail is named, so nothing has to be checked on the day.
+
+**HEADLINE:** WHO'S DRIVING YOU<br>TO THE AIRPORT?
+
+**CAPTION (Facebook)**
+```
+The week before Christmas, every house in Richmond has the same conversation.
+
+Who's taking who to the airport. Who's picking up the cousins. Who said they'd do it and is now acting like they never did.
+
+And there is always one person who makes every single run without being asked.
+
+Who's your airport person? Tag them below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SAT 19 DEC 10:00 · ROUTE CHECK — Punta Cana in December
+★ Route Check holds the Saturday 10:00 slot. No fare anywhere.
+
+**Picture:** `rva/heroes/PUJ_SUM_saona-island.jpg`. Viewed 6 Dec: a palm-lined beach, a thatched-roof restaurant, market stalls, wooden tables and umbrellas on the sand, small boats on turquoise water and people wading, with no readable text and no seasonal cues. The caption does not name the island.
+
+**HEADLINE:** PUNTA CANA<br>IN DECEMBER
+
+**CAPTION (Facebook)**
+```
+Punta Cana is dry and breezy in winter. Low eighties, and the Caribbean at its best.
+
+It stays dry and warm into spring, and the resorts calm down after Easter.
+
+We track 23 destinations out of Richmond, Punta Cana included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SUN 20 DEC 19:00 · CAROUSEL 5 cards — Three winter trips, no swimsuit needed
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Las Vegas, Denver and Boston winter entries in `DESTINATION-LINES.md`, verbatim. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE WINTER TRIPS, NO SWIMSUIT NEEDED |
+| 2 | Navy type card | Vegas is cool and sunny in winter. The shows, the food and the lights don't care about the season. |
+| 3 | Navy type card | Denver is sunnier in winter than people expect. The ski resorts are an hour or two away. |
+| 4 | Navy type card | Boston goes indoors in winter. Museums, oyster bars and North End kitchens carry the season. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Not every winter trip needs a swimsuit.
+
+Vegas is cool and sunny, and the shows, the food and the lights don't care about the season. Denver is sunnier than people expect, with the ski resorts an hour or two away. And Boston goes indoors: museums, oyster bars and North End kitchens carry the season.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
 ## Open — needs Glenn
 
 1. **The newsletter subscribe URL.** It appears in every destination review. Not inventing one — `rvacheapflights.com/deals` is the deals page, not a signup.
@@ -2539,3 +2718,10 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
    this weekend" single destination card** — one fall dest-hero plus its approved line from
    `DESTINATION-LINES.md`, no fare, no receipt, which costs nothing to build and reuses the 92
    heroes. Say yes and I will write both entries and the standing format.
+
+5. ★ **rvacheapflights.com IS DOWN (found 6 Dec 08:00 ET by the Sunday review).** Every URL on
+   the domain — `/`, `/deals`, `/r/subscribe`, the `/media/` host — and
+   `rva-flight-production.up.railway.app` return HTTP 404 `{"message":"Application not found"}`
+   with header `x-railway-fallback: true`, which is Railway saying no service answers for the
+   domain. Every RVA caption, including the rows already `scheduled` for 7–13 Dec, links to
+   `/deals`. Copy has not been changed, because the URL is settled; the site is what needs fixing.

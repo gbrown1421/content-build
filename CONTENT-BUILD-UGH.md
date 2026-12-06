@@ -2480,6 +2480,153 @@ Which one is still waiting at your house? Comment A or B.
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-06 — entries 14–20 Dec.** UGH has a row on every day, 14–20 Dec. Every one is a type-only card with no photograph, alternating Comment poll (12:00) and Question post (11:00), the same as the last two weeks. All seven rows are `builder`. The first moment photo out of its 90-day lock is `snack-explosion-in-the-back-seat` on 20 Dec (per the 29 Nov note); it is not used here because moment statics are Glenn's to author.
+
+## MON 14 DEC 12:00 · COMMENT POLL — THE PARKING LOT vs THE CHECKOUT LINE
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE PARKING LOT**, letter **B** above **THE CHECKOUT LINE**. Nothing else on the card.
+
+**Poll options:** `A — The parking lot` · `B — The checkout line`
+
+**HEADLINE:** WHICH ONE TAKES<br>LONGER?
+
+**CAPTION (Facebook)**
+```
+Two weeks before Christmas. The shopping is the easy part.
+
+A — the parking lot. Three laps, and somebody is already waiting with a blinker on for the same spot.
+B — the checkout line. Twelve people, one register open, and the person in front of you has a coupon question.
+
+Which one got you this weekend? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## TUE 15 DEC 11:00 · QUESTION POST — What did you learn the hard way this year
+**TYPE ONLY — no photograph.** UGH styling. Grow Through It band (blue).
+
+**HEADLINE:** WHAT DID YOU LEARN<br>THE HARD WAY THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+Every year teaches you something. Usually the hard way.
+
+Back up the phone. Read the whole email before you reply. Ask for help sooner than you think you need it.
+
+What did this year teach you? Tell us below. Somebody else probably needs to hear it.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## WED 16 DEC 12:00 · COMMENT POLL — THE WRAPPING PAPER vs THE GIFT BAG
+**FB comment poll. TYPE ONLY.** UGH styling, purple divider. Express Yourself band (purple).
+
+**Card:** letter **A** above **THE WRAPPING PAPER**, letter **B** above **THE GIFT BAG**. Nothing else on the card.
+
+**Poll options:** `A — The wrapping paper` · `B — The gift bag`
+
+**HEADLINE:** WHICH ONE ARE<br>YOU THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+Wrapping night. Everybody has a system.
+
+A — the wrapping paper. Sharp corners, too much tape, and the roll runs out two inches short.
+B — the gift bag. Tissue paper on top, and nobody has to know.
+
+Which one are you this year? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## THU 17 DEC 11:00 · QUESTION POST — What's getting you through this week
+**TYPE ONLY — no photograph.** UGH styling. Push Through It band (red).
+
+**HEADLINE:** WHAT'S GETTING YOU<br>THROUGH THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+The week before the holidays is a lot. Everything is due, and everyone needs something.
+
+So what's keeping you going? The coffee. The playlist in the car. The friend who answers every text, even the long ones.
+
+Tell us below. Yours might get someone else through theirs.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## FRI 18 DEC 12:00 · COMMENT POLL — THE FLIGHT vs THE DRIVE
+**FB comment poll. TYPE ONLY.** UGH styling, red divider. Push Through It band (red).
+
+**Card:** letter **A** above **THE FLIGHT**, letter **B** above **THE DRIVE**. Nothing else on the card.
+
+**Poll options:** `A — The flight` · `B — The drive`
+
+**HEADLINE:** WHICH ONE IS<br>WORSE?
+
+**CAPTION (Facebook)**
+```
+Getting there for the holidays. Two ways it goes.
+
+A — the flight. Delayed once, then delayed again, and now the gate has changed.
+B — the drive. Seven hours, three stops, and somebody asks "are we there yet" before you reach the highway.
+
+Which one are you getting through this year? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SAT 19 DEC 11:00 · QUESTION POST — The tradition you'd never give up
+**TYPE ONLY — no photograph.** UGH styling. Express Yourself band (purple).
+
+**HEADLINE:** THE TRADITION YOU'D<br>NEVER GIVE UP?
+
+**CAPTION (Facebook)**
+```
+Some traditions are a lot of work. Some make no sense to anyone outside the family.
+
+The pajamas everybody has to wear in the picture. The recipe nobody is allowed to change. The movie you have all seen twenty times and watch again anyway.
+
+What's the one you'd never give up? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## SUN 20 DEC 12:00 · COMMENT POLL — THE LIST vs THE BUDGET
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE LIST**, letter **B** above **THE BUDGET**. Nothing else on the card.
+
+**Poll options:** `A — The list` · `B — The budget`
+
+**HEADLINE:** WHICH ONE IS<br>WINNING?
+
+**CAPTION (Facebook)**
+```
+Last Sunday before Christmas. Something is winning, and it isn't you.
+
+A — the list. Three people still have nothing, and one of them is impossible to shop for.
+B — the budget. You had one. It was a good one.
+
+Which one is still giving you trouble? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
 ## Open — needs Glenn
 
 1. **OpenAI key for `fable`** — the only thing between Meet Pip and Friday 08:00.

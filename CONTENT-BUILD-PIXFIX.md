@@ -2402,6 +2402,172 @@ Order: https://pixfixstudio.com/order.html
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-06 — entries 14–20 Dec.** Every picture is a named file in `media_assets` under `studio-canon/`. Every single-angle file below has never appeared anywhere in this file before, except Moxie Bell's master reference (cover only) and the nine Gertie Gumdrop files that make up Wednesday's full rotation, which follows the precedent of the Kitt and Mabel reels. Moxie Bell has six files in the library (no three-quarter left and no rear three-quarters), so Moxie is never used for a full sheet, and Monday's slide 5 is a brand card. Thursday shows the right side on three different characters, because no single character has all three right-side angles unused. The Cragger family files are left out: they are UGH canon, not demo characters.
+
+## MON 14 DEC 12:00 · CAROUSEL 5 slides · Three views from one picture
+**PixFix styling.** Library assets only. One character: Moxie Bell. **The cover says three, and slides 2, 3 and 4 are the three.**
+
+| Slide | Picture | Text |
+|---|---|---|
+| 1 | `studio-canon/moxie-bell/master-reference-158aee16.png` | ONE PICTURE IN. THREE VIEWS FROM IT. |
+| 2 | `studio-canon/moxie-bell/front-4de8b2bc.png` | The front, square on. |
+| 3 | `studio-canon/moxie-bell/three-quarter-right-e21f3bd2.png` | The three-quarter right. Halfway around. |
+| 4 | `studio-canon/moxie-bell/rear-482377e7.png` | The back. All the way around. |
+| 5 | PixFix brand card | Every set has eight angles plus the full sheet. From $129. |
+
+**CAPTION (Facebook)**
+```
+One picture in. Here are three of the views that come out of it.
+
+The front, square on. The three-quarter right, halfway around. And the back, all the way around. Same colors, same proportions, same details at every turn.
+
+This is Moxie Bell. Every PixFix set has eight angles plus the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## TUE 15 DEC 17:00 · STATIC — Turnaround of the week — the left profile
+**PixFix styling.** Library assets only. `studio-canon/bree/left-profile-95a75d2a.png`, full bleed.
+
+**HEADLINE:** THE WHOLE SHAPE,<br>FROM THE SIDE.
+
+**CAPTION (Facebook)**
+```
+A profile shows what a front view can't: how far everything sits out from the face, and the shape of the whole character from the side.
+
+Every PixFix set has both profiles, left and right.
+
+This is Bree, left profile.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## WED 16 DEC 18:00 · REEL — It all starts with one picture
+**PixFix styling.** Library assets only, no generation. **This reel SPEAKS.** The narrator is picked at random by `content-kit/pixfix/say.mjs`. One character the whole way: GERTIE GUMDROP.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | `studio-canon/gertie-gumdrop/master-reference-36682b0e.png` | ONE PICTURE IN | `This is Gertie. It all starts with one picture.` |
+| 4–12s | `studio-canon/gertie-gumdrop/front-35d5339c.png` → `studio-canon/gertie-gumdrop/three-quarter-left-931ddb98.png` → `studio-canon/gertie-gumdrop/left-profile-0426c849.png` → `studio-canon/gertie-gumdrop/rear-three-quarter-left-578d3863.png` | *(nothing — the voice carries it)* | `First the front. Then Gertie turns to the left, one angle at a time.` |
+| 12–17s | `studio-canon/gertie-gumdrop/rear-4756ff08.png` → `studio-canon/gertie-gumdrop/rear-three-quarter-right-f16afd96.png` → `studio-canon/gertie-gumdrop/right-profile-89dd5cf2.png` → `studio-canon/gertie-gumdrop/three-quarter-right-45e700a6.png` | AND BACK AROUND | `Then the back, and all the way around to the front.` |
+| 17–21s | All eight `studio-canon/gertie-gumdrop/` angle files as one sheet | 8 ANGLES · 9 FILES | `Eight angles and the full sheet. No watermark.` |
+| 21–24s | PixFix brand card | FROM $129 · PIXFIXSTUDIO.COM | `From a hundred and twenty-nine dollars.` |
+
+**47 spoken words. 24s allows 55.** Beat by beat it is 9 / 14 / 11 / 7 / 6, against budgets of 9.2 / 18.4 / 11.5 / 9.2 / 6.9.
+
+**CAPTION (Facebook)**
+```
+It all starts with one picture.
+
+First the front. Then Gertie turns to the left, one angle at a time, then the back, and all the way around the right side to the front again. The full sheet puts all eight angles on one page.
+
+Nine files, no watermark. This is Gertie Gumdrop.
+
+From $129. Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## THU 17 DEC 12:00 · CAROUSEL 5 slides · The right side, on three characters
+**PixFix styling.** Library assets only. Three characters, one angle each. **The cover says three, and slides 2, 3 and 4 are the three.**
+
+| Slide | Picture | Text |
+|---|---|---|
+| 1 | TYPE ONLY. PixFix white with the PixFix rule | THE RIGHT SIDE GETS THREE ANGLES OF ITS OWN. |
+| 2 | `studio-canon/kaito-mochi/three-quarter-right-1450efc6.png` | Three-quarter right. This is Kaito Mochi. |
+| 3 | `studio-canon/bea-mercer/right-profile-9c2e1f12.png` | Right profile. This is Bea Mercer. |
+| 4 | `studio-canon/dottie-raines/rear-three-quarter-right-94cb80da.png` | Rear three-quarter right. This is Dottie Raines. |
+| 5 | PixFix brand card | All three in every set, plus the same three on the left. From $129. |
+
+**CAPTION (Facebook)**
+```
+The right side of a character gets three angles of its own: the three-quarter right, the right profile and the rear three-quarter right.
+
+Here they are on three different characters: Kaito Mochi, Bea Mercer and Dottie Raines.
+
+Every PixFix set has all three, the same three on the left, plus the front and the back. Eight angles and the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## FRI 18 DEC 17:00 · STATIC — Turnaround of the week — the rear three-quarter right
+**PixFix styling.** Library assets only. `studio-canon/pip-whittaker/rear-three-quarter-right-283416fb.png`, full bleed.
+
+**HEADLINE:** HALF THE BACK,<br>HALF THE SIDE.
+
+**CAPTION (Facebook)**
+```
+The rear three-quarter is the angle you need the moment a character walks away. Half the back, half the side.
+
+Every PixFix set has one on each side.
+
+This is Pip Whittaker, rear three-quarter right.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## SAT 19 DEC 12:00 · COMMENT POLL — Paper or screen?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **ON PAPER**. Right half: letter **B** above **ON A SCREEN**. Nothing else on the card.
+
+**Poll options:** `A — On paper` · `B — On a screen`
+
+**CAPTION (Facebook)**
+```
+Quick one for anyone with an original character. Where does your character get drawn?
+
+A — on paper. Pencil first, always.
+B — on a screen. Tablet, stylus, a hundred layers.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 20 DEC 17:00 · STATIC — Turnaround of the week — the three-quarter left
+**PixFix styling.** Library assets only. `studio-canon/bree/three-quarter-left-7e839df8.png`, full bleed.
+
+**HEADLINE:** A QUARTER TURN<br>TO THE LEFT.
+
+**CAPTION (Facebook)**
+```
+Turn a character a quarter of the way to the left and everything has to hold: the colors, the proportions, every detail that was there from the front.
+
+That is what a turnaround is for.
+
+This is Bree, three-quarter left.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
 ## Open — needs Glenn
 
 1. **Delete the Wed "winner delivered" post** from PixFix FB and IG. It states a winner who does
