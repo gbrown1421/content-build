@@ -2627,6 +2627,150 @@ Which one is still giving you trouble? Comment A or B.
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-13 — entries 21–27 Dec.** UGH has a row on every day, 21–27 Dec. Every one is a type-only card with no photograph, alternating Question post (11:00) and Comment poll (12:00), the same as the last three weeks. All seven rows are `builder`. Christmas Eve and Christmas Day are written for the day, with no promise about anything outside the post. No moment photos: moment statics are Glenn's to author.
+
+## MON 21 DEC 11:00 · QUESTION POST — What are you doing for you this week
+**TYPE ONLY — no photograph.** UGH styling. Grow Through It band (blue).
+
+**HEADLINE:** WHAT ARE YOU DOING<br>FOR YOU THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+Four days to Christmas. Everybody else's week is planned down to the minute.
+
+So what's the one thing you're doing for you? A walk without your phone. Twenty minutes in the car before you go inside. A nap you don't apologize for.
+
+Tell us below. Somebody might borrow yours.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## TUE 22 DEC 12:00 · COMMENT POLL — THE LAST-MINUTE RUN vs THE ONLINE ORDER
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE LAST-MINUTE RUN**, letter **B** above **THE ONLINE ORDER**. Nothing else on the card.
+
+**Poll options:** `A — The last-minute run` · `B — The online order`
+
+**HEADLINE:** WHICH ONE ARE YOU<br>COUNTING ON?
+
+**CAPTION (Facebook)**
+```
+Three days out, and one gift still isn't here.
+
+A — the last-minute run. One store, one item, and everybody in town had the same idea.
+B — the online order. "Arriving before Christmas." The tracking hasn't moved since Thursday.
+
+Which one are you counting on? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## WED 23 DEC 11:00 · QUESTION POST — Who are you showing up for this week
+**TYPE ONLY — no photograph.** UGH styling. Push Through It band (red).
+
+**HEADLINE:** WHO ARE YOU SHOWING<br>UP FOR THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+This week is a lot of showing up.
+
+The long drive to see family. The dinner you said you'd host. The call to the person who's spending this one alone.
+
+Who are you showing up for this year? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## THU 24 DEC 12:00 · COMMENT POLL — THE ASSEMBLY vs THE STOCKINGS
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE ASSEMBLY**, letter **B** above **THE STOCKINGS**. Nothing else on the card.
+
+**Poll options:** `A — The assembly` · `B — The stockings`
+
+**HEADLINE:** WHICH ONE HAS YOU<br>UP TONIGHT?
+
+**CAPTION (Facebook)**
+```
+Christmas Eve. The house is finally quiet.
+
+A — the assembly. Forty pieces, one tiny wrench, and two screws left over at the end.
+B — the stockings. They were going to be done last week. They are still in the shopping bags.
+
+Which one has you up tonight? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## FRI 25 DEC 11:00 · QUESTION POST — What's the best part of today so far
+**TYPE ONLY — no photograph.** UGH styling. Express Yourself band (purple).
+
+**HEADLINE:** WHAT'S THE BEST PART<br>OF TODAY SO FAR?
+
+**CAPTION (Facebook)**
+```
+Merry Christmas.
+
+Some of today will go sideways. The rolls will burn, somebody will be late, and the dog will find the wrapping paper.
+
+So tell us the good part. What's the best thing about today so far? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## SAT 26 DEC 12:00 · COMMENT POLL — THE RETURNS LINE vs THE CLEANUP
+**FB comment poll. TYPE ONLY.** UGH styling, red divider. Push Through It band (red).
+
+**Card:** letter **A** above **THE RETURNS LINE**, letter **B** above **THE CLEANUP**. Nothing else on the card.
+
+**Poll options:** `A — The returns line` · `B — The cleanup`
+
+**HEADLINE:** WHICH ONE ARE YOU<br>FACING TODAY?
+
+**CAPTION (Facebook)**
+```
+The day after.
+
+A — the returns line. One sweater, a receipt you hope you kept, and forty people with the same plan.
+B — the cleanup. Boxes everywhere, a tree dropping needles, and a fridge full of containers with no lids.
+
+Which one are you facing today? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 27 DEC 11:00 · QUESTION POST — What are you leaving behind this year
+**TYPE ONLY — no photograph.** UGH styling. Grow Through It band (blue).
+
+**HEADLINE:** WHAT ARE YOU LEAVING<br>BEHIND THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+One more week in the year. Not everything has to come with you.
+
+The habit that wasn't working. The grudge that got heavy. The plan you kept for somebody else's sake.
+
+What are you leaving behind in this one? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
 ## Open — needs Glenn
 
 1. **OpenAI key for `fable`** — the only thing between Meet Pip and Friday 08:00.

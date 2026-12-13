@@ -2703,6 +2703,183 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-13 — entries 21–27 Dec.** One photo slot this week: `rva/heroes/LIS_SUM_oceanarium.jpg`, a named file in `media_assets` that appears nowhere earlier in this file, viewed on 13 Dec from the local copy at `rva-flight-src/RVAFlight-Web-1/media/rva/heroes/`. It sits on the SPRING beat of the Lisbon reel, because it shows people in shorts on a sunny waterfront. **Every WIN hero, and every warm-weather FAL and SUM hero, has been used since 25 Oct**, so the rest of the week is type only. Left out after viewing: `FCO_SUM_colosseum-summer.jpg` (blazing sun and summer crowds, against a Rome winter line that says "quiet"), `TPA_SUM_busch-gardens-summer.jpg` (a recognizable theme park, against a Tampa line about beaches), `LHR_SUM_shard-skyline.jpg` (summer flowers and full green trees), `MCO_SUM_volcano-bay.jpg` (a water park full of swimmers, wrong for winter). Destination lines are from `DESTINATION-LINES.md`, verbatim or cut down. No fares anywhere. **rvacheapflights.com still returns Railway's 404 "Application not found" on 13 Dec** (Open item 5); the `/deals` line is kept because the URL is settled. No Story poll on Christmas Day: Glenn posts those by hand, so the second poll of the week is Saturday. Story poll `.txt` drop files are not written by this run: `rva/build-poll-dropfiles.mjs` still writes both files, and the split in charter §2c-1 is not built.
+
+## MON 21 DEC 07:30 · STORY POLL — THE CHECK-IN *(Instagram only)*
+- **Question:** Getting to the airport: two hours early, or just in time?
+- **A:** Two hours early · **B:** Just in time
+- **Background:** title **THE CHECK-IN**, line **Early, or just in time?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## MON 21 DEC 18:00 · REEL 30s — Destination review: Lisbon
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **43 spoken words. 30s allows 69.** Lines are the Lisbon winter and spring entries in `DESTINATION-LINES.md`, verbatim or cut down. Picture viewed 13 Dec: a modern glass-and-steel aquarium building standing in green water, a waterfront promenade with café tables under cream umbrellas, people walking in shorts, palm trees, a sailboat and a tall white tower on the skyline, with no readable text in frame. It goes on the spring beat only, because the shorts and the crowd do not match "mild and quiet in winter". Nothing in the reel names the building.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–8s | Navy type card | LISBON | `Lisbon is mild and quiet in winter.` |
+| 8–15s | Navy type card | THE VIEWPOINTS ARE ALL YOURS | `The trams and the viewpoints are all yours.` |
+| 15–23s | `rva/heroes/LIS_SUM_oceanarium.jpg`, slow pan | THEN SPRING | `Spring is sunny and mild. The best walking weather of the year, before the summer rush.` |
+| 23–30s | RVA brand card | WE CHECK RIC EVERY MORNING | `It is one of twenty-three places we watch from Richmond, every morning.` |
+
+**CAPTION (Facebook)**
+```
+Lisbon is mild and quiet in winter. The trams and the viewpoints are all yours.
+
+Spring is sunny and mild, the best walking weather of the year, before the summer rush.
+
+It is one of 23 destinations we watch from Richmond.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## TUE 22 DEC 12:00 · CAROUSEL 5 cards — Three cities that light up for the holidays
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the New York, Paris and London winter entries in `DESTINATION-LINES.md`, verbatim. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE CITIES THAT LIGHT UP FOR THE HOLIDAYS |
+| 2 | Navy type card | New York is the holiday windows in December. Then a quiet, easier January. |
+| 3 | Navy type card | Paris is gray, quiet and cozy in winter. Shorter museum lines, and holiday lights into January. |
+| 4 | Navy type card | London is short days and bright lights in winter. West End shows, and pubs with fires. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Three cities that light up for the holidays.
+
+New York is the holiday windows in December, then a quiet, easier January. Paris is gray, quiet and cozy, with shorter museum lines and holiday lights into January. And London is short days and bright lights: West End shows, and pubs with fires.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## WED 23 DEC 19:00 · QUESTION POST — Where's your first trip of next year
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** WHERE'S YOUR FIRST<br>TRIP OF NEXT YEAR?
+
+**CAPTION (Facebook)**
+```
+The new calendar is almost here, and it's full of empty weekends.
+
+Is the first trip already booked? Is it the one you keep talking about? Is it just somewhere warm, anywhere warm?
+
+Where's your first trip of next year? Tell us below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## THU 24 DEC 12:30 · REEL 20s — Two places for an easy January
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **Type cards only, no photographs.** **36 spoken words. 20s allows 46.** Lines are the New York and Orlando winter entries in `DESTINATION-LINES.md`, verbatim or cut down. **The cover says two, and cards 2 and 3 are the two.**
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | Navy type card | TWO PLACES FOR AN EASY JANUARY | `Two places that get easier in January.` |
+| 4–10s | Navy type card | NEW YORK | `New York is the holiday windows in December. Then a quiet, easier January.` |
+| 10–16s | Navy type card | ORLANDO | `Orlando is mild in winter, in the seventies. January is quiet.` |
+| 16–20s | RVA brand card | CHECKED EVERY MORNING | `We check both every morning.` |
+
+**CAPTION (Facebook)**
+```
+Two places that get easier in January.
+
+New York is the holiday windows in December, then a quiet, easier January. Orlando is mild in winter, in the seventies. The parks dress for the holidays, and January is quiet.
+
+We track 23 destinations out of Richmond, these two included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## FRI 25 DEC 17:30 · LOCAL IDENTITY — Merry Christmas, Richmond
+**Navy type card, orange rule, with no photograph.** No fares anywhere. No neighborhood or road is named.
+
+**HEADLINE:** MERRY CHRISTMAS,<br>RICHMOND.
+
+**CAPTION (Facebook)**
+```
+Merry Christmas, Richmond.
+
+To everyone who flew in, drove up, or waited at the curb for somebody this week: you made it.
+
+And to everyone working today so the rest of us could get home, thank you.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SAT 26 DEC 08:00 · STORY POLL — THE TRIP BACK *(Instagram only)*
+- **Question:** Heading home after the holidays: beat the rush, or stay till the end?
+- **A:** Beat the rush · **B:** Stay till the end
+- **Background:** title **THE TRIP BACK**, line **Beat the rush, or stay?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## SAT 26 DEC 10:00 · ROUTE CHECK — Tampa in January
+★ Route Check holds the Saturday 10:00 slot. No fare anywhere.
+
+**Picture:** Navy type card, orange rule, headline only. Every Tampa hero has been used since 2 Nov, and the one unused Tampa picture (`TPA_SUM_busch-gardens-summer.jpg`) is a theme park, not a beach.
+
+**HEADLINE:** TAMPA<br>IN JANUARY
+
+**CAPTION (Facebook)**
+```
+Tampa is dry and sunny in winter. The Gulf beaches are quiet and wide open.
+
+Then March means spring training around the Bay. Warm, dry, and easy beach days.
+
+We track 23 destinations out of Richmond, Tampa included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SUN 27 DEC 19:00 · CAROUSEL 5 cards — Three January trips worth taking
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Miami, Cancún and Charleston winter entries in `DESTINATION-LINES.md`, verbatim or cut down (Miami's Art Basel clause is dropped: it is early December and over by the 27th). No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE JANUARY TRIPS WORTH TAKING |
+| 2 | Navy type card | Winter is why people go to Miami. Dry, sunny, mid-seventies. |
+| 3 | Navy type card | Winter is Cancún's best weather. Dry, sunny, low eighties, and the sea is calm and clear. |
+| 4 | Navy type card | Charleston is mild and quiet in winter. High fifties, short lines, and peak oyster season. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+January is wide open. Here are three ways to use it.
+
+Winter is why people go to Miami: dry, sunny, mid-seventies. Cancún has its best weather of the year, dry and sunny in the low eighties, with the sea calm and clear. And Charleston is mild and quiet, in the high fifties, with short lines and peak oyster season.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
 ## Open — needs Glenn
 
 1. **The newsletter subscribe URL.** It appears in every destination review. Not inventing one — `rvacheapflights.com/deals` is the deals page, not a signup.

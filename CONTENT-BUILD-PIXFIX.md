@@ -2568,6 +2568,165 @@ Order: https://pixfixstudio.com/order.html
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-13 — entries 21–27 Dec.** Every picture is a named file in `media_assets` under `studio-canon/`. Two files have never appeared in this file before: `dottie-raines/left-profile-c3f4884d.png` and `bea-mercer/rear-three-quarter-left-935882ed.png` (both Monday). Every other file was last used on or before 26 Nov, so none repeats inside 14 days. The 90-day lock is not applied to canon files: Glenn's scope correction of 2026-08-23 (memory `library-rotation`) puts character content outside the cooldown. Wednesday's reel is Tank Bramble's full rotation (eight angles last used 9 Nov, master reference 26 Nov), following the Kitt, Mabel and Gertie reels. The Cragger family files are left out: they are UGH canon, not demo characters.
+
+## MON 21 DEC 12:00 · CAROUSEL 5 slides · The left side, on three characters
+**PixFix styling.** Library assets only. Three characters, one angle each. **The cover says three, and slides 2, 3 and 4 are the three.**
+
+| Slide | Picture | Text |
+|---|---|---|
+| 1 | TYPE ONLY. PixFix white with the PixFix rule | THE LEFT SIDE GETS THREE ANGLES OF ITS OWN. |
+| 2 | `studio-canon/ollie-quibble/three-quarter-left-7c929a96.png` | Three-quarter left. This is Ollie Quibble. |
+| 3 | `studio-canon/dottie-raines/left-profile-c3f4884d.png` | Left profile. This is Dottie Raines. |
+| 4 | `studio-canon/bea-mercer/rear-three-quarter-left-935882ed.png` | Rear three-quarter left. This is Bea Mercer. |
+| 5 | PixFix brand card | All three in every set, plus the same three on the right. From $129. |
+
+**CAPTION (Facebook)**
+```
+Last week it was the right side. This week, the left: the three-quarter left, the left profile and the rear three-quarter left.
+
+Here they are on three different characters: Ollie Quibble, Dottie Raines and Bea Mercer.
+
+Every PixFix set has all three, the same three on the right, plus the front and the back. Eight angles and the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## TUE 22 DEC 17:00 · STATIC — Turnaround of the week — the three-quarter right
+**PixFix styling.** Library assets only. `studio-canon/spel/three-quarter-right-e4030bac.png`, full bleed.
+
+**HEADLINE:** THE FACE AND THE SIDE,<br>AT THE SAME TIME.
+
+**CAPTION (Facebook)**
+```
+The three-quarter view shows the face and the side at the same time. That's why it's the angle that carries the most character.
+
+Every PixFix set has one on each side.
+
+This is Spel, three-quarter right.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## WED 23 DEC 18:00 · REEL — One picture is all we started with
+**PixFix styling.** Library assets only, no generation. **This reel SPEAKS.** The narrator is picked at random by `content-kit/pixfix/say.mjs`. One character the whole way: TANK BRAMBLE.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | `studio-canon/tank-bramble/master-reference-22bda700.png` | ONE PICTURE IN | `This is Tank. One picture is all we started with.` |
+| 4–12s | `studio-canon/tank-bramble/front-4b02b513.png` → `studio-canon/tank-bramble/three-quarter-right-3fc2a6d8.png` → `studio-canon/tank-bramble/right-profile-4159ecb8.png` → `studio-canon/tank-bramble/rear-three-quarter-right-752b46dc.png` → `studio-canon/tank-bramble/rear-eccdf4d1.png` | *(nothing — the voice carries it)* | `Then Tank turns to the right, one angle at a time, all the way to the back.` |
+| 12–17s | `studio-canon/tank-bramble/rear-three-quarter-left-3816b362.png` → `studio-canon/tank-bramble/left-profile-7f3cffdd.png` → `studio-canon/tank-bramble/three-quarter-left-fcadd560.png` | AND BACK TO THE FRONT | `Then around the left side and back to the front.` |
+| 17–21s | All eight `studio-canon/tank-bramble/` angle files as one sheet | 8 ANGLES · 9 FILES | `Eight angles and the full sheet. No watermark.` |
+| 21–24s | PixFix brand card | FROM $129 · PIXFIXSTUDIO.COM | `From a hundred and twenty-nine dollars.` |
+
+**50 spoken words. 24s allows 55.** Beat by beat it is 10 / 16 / 10 / 8 / 6, against budgets of 9.2 / 18.4 / 11.5 / 9.2 / 6.9. Beat 1 is one word over its share; the 4–12s beat has two words spare to absorb it.
+
+**CAPTION (Facebook)**
+```
+One picture is all we started with.
+
+Then Tank turns to the right, one angle at a time, all the way to the back, then around the left side and back to the front. The full sheet puts all eight angles on one page.
+
+Nine files, no watermark. This is Tank Bramble.
+
+From $129. Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## THU 24 DEC 12:00 · COMMENT POLL — Same look, or a holiday outfit?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **SAME LOOK ALL YEAR**. Right half: letter **B** above **A HOLIDAY OUTFIT**. Nothing else on the card.
+
+**Poll options:** `A — Same look all year` · `B — A holiday outfit`
+
+**CAPTION (Facebook)**
+```
+Christmas Eve question for anyone with an original character.
+
+A — same look all year. The look is the look.
+B — a holiday outfit. Sweater, scarf, maybe a hat with a bell on it.
+
+Which one is yours? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## FRI 25 DEC 17:00 · STATIC — Turnaround of the week — the front
+**PixFix styling.** Library assets only. `studio-canon/pip-whittaker/front-7a8f9daa.png`, full bleed.
+
+**HEADLINE:** WHERE EVERY<br>SET STARTS.
+
+**CAPTION (Facebook)**
+```
+Merry Christmas from PixFix Studio.
+
+Every set starts here: the front, square on. Seven more angles turn from it, and every one has to match it.
+
+This is Pip Whittaker, front view.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## SAT 26 DEC 12:00 · COMMENT POLL — Name first, or look first?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **THE NAME**. Right half: letter **B** above **THE LOOK**. Nothing else on the card.
+
+**Poll options:** `A — The name` · `B — The look`
+
+**CAPTION (Facebook)**
+```
+Quick one for anyone with an original character. Which came first?
+
+A — the name. You knew who they were before you knew what they looked like.
+B — the look. The drawing came first, and the name took weeks.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 27 DEC 17:00 · STATIC — Turnaround of the week — the back
+**PixFix styling.** Library assets only. `studio-canon/brenda-fftt/rear-6620c7cb.png`, full bleed.
+
+**HEADLINE:** EVERYTHING THE<br>FRONT VIEW HIDES.
+
+**CAPTION (Facebook)**
+```
+The back is the angle nobody draws until they need it, and then they need it right away. The hair, the back of the outfit, everything the front view hides has to match.
+
+Every PixFix set has it.
+
+This is Brenda Fftt, from the back.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
 ## Open — needs Glenn
 
 1. **Delete the Wed "winner delivered" post** from PixFix FB and IG. It states a winner who does
