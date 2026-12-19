@@ -68,3 +68,20 @@ Same fix, same deploy: import `easternOffset` (copy or share it into the app sid
 This file is an app route, so it ships with the Lovable publish of `f42abd5c`, not the edge-function
 deploy — prove it with one driver pass on a slot between 60 and 120 minutes late (attempted, not
 MISSED). Ship both in one change and one Process Alert.
+
+## Addendum 2026-12-19 11:40am ET (charter review): local sweep fixed, health still not deployed
+
+**Process Alert:** content-kit `health/sweep.mjs` now recomputes each slot's lateness at the date's
+real Eastern offset (`health/eastern.mjs`), so it no longer reposts a slot before it is due.
+Commit `d02b3b0`, pushed.
+
+- Before, 11:38am dry run: `REPOST 2026-12-19 12:00 pixfix - Comment poll - Paper or screen? (1h late)`.
+- After, same slot: `1 slot(s) health called overdue are not due yet`, 0 missed. 5 of 5 tests pass, and
+  one of them shows the old -04:00 calling the same slot 53 minutes late.
+- First scheduled run on the new code: the 11:53am sweep, 19 Dec. Its result was not seen by this review.
+- Doubles check (GHL `list`, all three brands, 6 Dec to 19 Dec): no caption has two published records
+  on the same account (ugh 27, pixfix 24, rva 34 published records). GHL's records only; the live
+  pages were not looked at.
+
+Still open: deploy `ad73eb3` (health) and fix `daily-driver-v2.ts:234`, both through Lovable.
+Until then `channels.mjs` still reports on-the-hour slots as overdue, with a false `p0`, before they are due.
