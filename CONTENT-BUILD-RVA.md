@@ -2880,6 +2880,183 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-20 — entries 28 Dec–3 Jan.** Five photographs this week, all named files in `media_assets` that appear nowhere earlier in this file, all opened on 20 Dec from `rva-flight-src/RVAFlight-Web-1/media/rva/heroes/`. Left out after viewing: `BNA_SUM_broadway-music.jpg` (shorts and summer crowds against a winter line) and `CDG_SPR_cherry-blossoms.jpg` (good, held for a later spring post). No fares anywhere. **rvacheapflights.com is back:** `/` and `/deals` both returned 200 on 20 Dec. No Story poll on New Year's Day, because those are posted by hand, so the second poll of the week is Saturday. The `.txt` files for both Story polls are in `content-kit/out/drive`; the backgrounds are the Producer's.
+
+## MON 28 DEC 07:30 · STORY POLL — THE NAP *(Instagram only)*
+- **Question:** On the plane: sleep the whole way, or stay awake?
+- **A:** Sleep · **B:** Stay awake
+- **Background:** title **THE NAP**, line **Sleep, or stay awake?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## MON 28 DEC 18:00 · REEL 30s — Destination review: Rome
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **43 spoken words. 30s allows 69.** Lines are the Rome winter and spring entries in `DESTINATION-LINES.md`, verbatim or cut down. Picture opened 20 Dec: a wide piazza with a fountain, an obelisk, café tables under cream umbrellas and beds of bright flowers, with no readable text. It goes on the spring beat only, because the flowers do not match a winter line. Nothing names the piazza.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–8s | Navy type card | ROME | `Rome is mild and quiet in winter.` |
+| 8–15s | Navy type card | SHORTER LINES | `Shorter lines at the Vatican and the Colosseum.` |
+| 15–23s | `rva/heroes/FCO_SPR_piazza-navona-spring.jpg`, slow pan | THEN SPRING | `Spring is warm and in bloom. The best months to walk it, before the summer heat.` |
+| 23–30s | RVA brand card | WE CHECK RIC EVERY MORNING | `It is one of twenty-three places we watch from Richmond, every morning.` |
+
+**CAPTION (Facebook)**
+```
+Rome is mild and quiet in winter, with shorter lines at the Vatican and the Colosseum.
+
+Spring is warm and in bloom. Those are the best months to walk it, before the summer heat.
+
+It is one of 23 destinations we watch from Richmond.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## TUE 29 DEC 12:00 · CAROUSEL 5 cards — Three cities where the music carries the winter
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Nashville, Chicago and Dublin winter entries in `DESTINATION-LINES.md`, verbatim. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE CITIES WHERE THE MUSIC CARRIES THE WINTER |
+| 2 | Navy type card | Nashville is mild in winter by most standards. The music doesn't take the season off. |
+| 3 | Navy type card | Chicago goes indoors in winter. Museums, jazz clubs and deep-dish carry the cold months. |
+| 4 | Navy type card | Dublin has short days and long evenings in winter. That's what the pubs and the live music are for. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Three cities where the music carries the winter.
+
+Nashville is mild by most standards, and the music doesn't take the season off. Chicago goes indoors, where museums, jazz clubs and deep-dish carry the cold months. And Dublin has short days and long evenings, which is what the pubs and the live music are for.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## WED 30 DEC 19:00 · QUESTION POST — Where would you go back to tomorrow
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** WHERE WOULD YOU GO<br>BACK TO TOMORROW?
+
+**CAPTION (Facebook)**
+```
+Some trips you take once and you're done. Some you'd take again tomorrow.
+
+The beach where you finally slept. The city where you got lost on purpose. The little restaurant you still talk about.
+
+Where would you go back to tomorrow? Tell us below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## THU 31 DEC 12:30 · REEL 20s — Two warm places to start the year
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **39 spoken words. 20s allows 46.** **Type cards only, no photographs.** Lines are the Montego Bay and Punta Cana winter entries in `DESTINATION-LINES.md`, verbatim or cut down. **The cover says two, and cards 2 and 3 are the two.**
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | Navy type card | TWO WARM PLACES TO START THE YEAR | `Two warm places to start the new year.` |
+| 4–10s | Navy type card | MONTEGO BAY | `Montego Bay has its best weather in winter. Dry, breezy, mid-eighties.` |
+| 10–16s | Navy type card | PUNTA CANA | `Punta Cana is dry and breezy too. Low eighties, and the Caribbean at its best.` |
+| 16–20s | RVA brand card | CHECKED EVERY MORNING | `We check both every morning.` |
+
+**CAPTION (Facebook)**
+```
+Two warm places to start the new year.
+
+Montego Bay has its best weather in winter: dry, breezy, mid-eighties. Punta Cana is dry and breezy too, in the low eighties, with the Caribbean at its best.
+
+We track 23 destinations out of Richmond, these two included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## FRI 1 JAN 17:30 · LOCAL IDENTITY — Happy New Year, Richmond
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** HAPPY NEW YEAR,<br>RICHMOND.
+
+**CAPTION (Facebook)**
+```
+Happy New Year, Richmond.
+
+Here's to the ones who stayed up, the ones who didn't, and the ones still on their way home.
+
+There's a whole year of weekends out there, and nobody has used one yet.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SAT 2 JAN 08:00 · STORY POLL — THE COUNTDOWN *(Instagram only)*
+- **Question:** The trip is booked: count down the days, or forget about it until the night before?
+- **A:** Count the days · **B:** Forget about it
+- **Background:** title **THE COUNTDOWN**, line **Count the days, or forget?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## SAT 2 JAN 10:00 · ROUTE CHECK — Fort Myers in January
+★ Route Check holds the Saturday 10:00 slot. No fare anywhere.
+
+**Picture:** `rva/heroes/RSW_SPR_edison-ford-estates.jpg`. Opened 20 Dec: a white-porched house, tall palms, bright bougainvillea, small boats on blue water and a low bridge, with no readable text. The caption does not name the estate.
+
+**HEADLINE:** FORT MYERS<br>IN JANUARY
+
+**CAPTION (Facebook)**
+```
+January in Fort Myers is dry and in the seventies.
+
+And baseball is closer than it feels. Spring training starts in late February, and by March it's warm, dry beach days and a calm, clear Gulf.
+
+We track 23 destinations out of Richmond, Fort Myers included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SUN 3 JAN 19:00 · CAROUSEL 5 cards — Three spring trips to start watching now
+**The cover says three, and cards 2, 3 and 4 are the three.** Lines are the New York, London and Charleston spring entries in `DESTINATION-LINES.md`, verbatim or cut down (Charleston's azaleas are dropped, because the picture has none). All three pictures opened 20 Dec, with no readable text in frame. Nothing names the gardens or the street. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE SPRING TRIPS TO START WATCHING NOW |
+| 2 | `rva/heroes/JFK_SPR_cherry-blossoms.jpg` | New York thaws out in spring. Parks in bloom, rooftops open, long walks again. |
+| 3 | `rva/heroes/LHR_SPR_kew-bloom.jpg` | London's parks bloom in spring. Longer evenings, and the city before the summer crowds. |
+| 4 | `rva/heroes/CHS_SPR_horse drawn carriage.jpg` | Charleston is at its prettiest in spring. Warm afternoons, and every patio open again. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+It's January. Spring is the trip to start watching now.
+
+New York thaws out: parks in bloom, rooftops open, long walks again. London's parks bloom too, with longer evenings and the city before the summer crowds. And Charleston is at its prettiest, with warm afternoons and every patio open again.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
 ## Open — needs Glenn
 
 1. **The newsletter subscribe URL.** It appears in every destination review. Not inventing one — `rvacheapflights.com/deals` is the deals page, not a signup.
@@ -2896,7 +3073,7 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
    `DESTINATION-LINES.md`, no fare, no receipt, which costs nothing to build and reuses the 92
    heroes. Say yes and I will write both entries and the standing format.
 
-5. ★ **rvacheapflights.com IS DOWN (found 6 Dec 08:00 ET by the Sunday review).** Every URL on
+5. **CLOSED. rvacheapflights.com is back: `/` and `/deals` both returned 200 on 20 Dec 08:0x ET.** The cause was the expired Railway trial, and Glenn upgraded the plan on 13 Dec. Original note, for the record: the site was found down 6 Dec 08:00 ET by the Sunday review. Every URL on
    the domain — `/`, `/deals`, `/r/subscribe`, the `/media/` host — and
    `rva-flight-production.up.railway.app` return HTTP 404 `{"message":"Application not found"}`
    with header `x-railway-fallback: true`, which is Railway saying no service answers for the

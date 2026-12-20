@@ -2771,6 +2771,154 @@ UGH happens. We still show up.
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-20 — entries 28 Dec–3 Jan.** UGH has a row on every day. Two photo statics return after four weeks of type-only cards: `dog-starts-barking-during-an-important-video-call` (29 Dec) and `handshake-with-a-dirty-hand` (2 Jan). Both were planned in November, both expired unbuilt (`exception`), and neither has reached a stranger, so neither is inside a 90-day lock. Both photos were opened on 20 Dec and the captions rewritten to match what is in the frame. Both moments come from `ugh_moment_pool`; none was invented. The automation returned `no_image_in_response` on both in November, so if it does that again the morning run has to build them from the named file. Held back after viewing: `zipper-or-button-failure-at-the-worst-time` (the subject of the frame is an open fly). Statics are `automation`; the type-only cards are `builder`. No UGH reel: the narrator key is still the blocker.
+
+## MON 28 DEC 12:00 · COMMENT POLL — THE WORK EMAIL vs THE PAJAMAS
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE WORK EMAIL**, letter **B** above **THE PAJAMAS**. Nothing else on the card.
+
+**Poll options:** `A — The work email` · `B — The pajamas`
+
+**HEADLINE:** WHICH ONE IS<br>WINNING TODAY?
+
+**CAPTION (Facebook)**
+```
+It's the week between the holidays. Nobody knows what day it is.
+
+A — the work email. Somebody sent one. You saw it. Now you know about it.
+B — the pajamas. Day four. They've stopped being pajamas and started being an outfit.
+
+Which one is winning today? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## TUE 29 DEC 11:00 · STATIC — You unmuted. So did the dog.
+**Daily moment.** Library asset, approved: `2026-09-17/dceb69b7-d418-4f76-bc3e-b0878028dad3.png` (pool slug `dog-starts-barking-during-an-important-video-call`). Laugh Through It band (orange).
+
+**HEADLINE:** YOU UNMUTED.<br>SO DID THE DOG.
+
+**CAPTION (Facebook)**
+```
+The one meeting nobody canceled this week. Camera on, good jacket, notes ready. Your turn to talk.
+
+You unmute, and that is the exact second the dog decides the whole call needs to hear about something outside.
+
+You reach down, make the face, and hope four people didn't hear it.
+
+They heard it.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## WED 30 DEC 11:00 · QUESTION POST — What are you proud of from this year
+**TYPE ONLY — no photograph.** UGH styling. Grow Through It band (blue).
+
+**HEADLINE:** WHAT ARE YOU PROUD OF<br>FROM THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+Not the one you'd put in the holiday card. The real one.
+
+The thing you finished when you wanted to quit. The apology you finally made. The hard month you got through without telling anybody it was hard.
+
+What are you proud of from this year? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## THU 31 DEC 12:00 · COMMENT POLL — THE COUNTDOWN vs THE COUCH
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE COUNTDOWN**, letter **B** above **THE COUCH**. Nothing else on the card.
+
+**Poll options:** `A — The countdown` · `B — The couch`
+
+**HEADLINE:** WHICH ONE GETS YOU<br>TONIGHT?
+
+**CAPTION (Facebook)**
+```
+New Year's Eve. There are two kinds of people tonight.
+
+A — the countdown. Shoes on, snacks out, wide awake at midnight and sorry by seven.
+B — the couch. Blanket by nine. You'll find out it's midnight from the neighbors' fireworks.
+
+Which one gets you tonight? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## FRI 1 JAN 11:00 · QUESTION POST — What do you want more of this year
+**TYPE ONLY — no photograph.** UGH styling. Express Yourself band (purple).
+
+**HEADLINE:** WHAT DO YOU WANT<br>MORE OF THIS YEAR?
+
+**CAPTION (Facebook)**
+```
+Happy New Year.
+
+Skip the resolution. You don't have to fix anything today.
+
+Just name the thing you want more of. Slow mornings. Dinners with everybody at the table. Saying no without a paragraph explaining why.
+
+What do you want more of this year? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## SAT 2 JAN 11:00 · STATIC — Of course they want to shake
+**Daily moment.** Library asset, approved: `2026-09-17/5810dfe3-f269-44ba-8fd9-c9204ac5a865.png` (pool slug `handshake-with-a-dirty-hand`). Laugh Through It band (orange).
+
+**HEADLINE:** OF COURSE THEY<br>WANT TO SHAKE.
+
+**CAPTION (Facebook)**
+```
+You're elbow-deep in it. Grease past the wrist, a rag in your pocket, and not one clean finger.
+
+That is exactly when somebody in a blazer walks up with a hand already out.
+
+There's a half second where you both look at your hand. Then you both look at theirs. Nobody wants to be the one who backs out first.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## SUN 3 JAN 12:00 · COMMENT POLL — THE EARLY ALARM vs THE FULL INBOX
+**FB comment poll. TYPE ONLY.** UGH styling, red divider. Push Through It band (red).
+
+**Card:** letter **A** above **THE EARLY ALARM**, letter **B** above **THE FULL INBOX**. Nothing else on the card.
+
+**Poll options:** `A — The early alarm` · `B — The full inbox`
+
+**HEADLINE:** WHICH ONE ARE YOU<br>DREADING MORE?
+
+**CAPTION (Facebook)**
+```
+Last day before real life starts back up.
+
+A — the early alarm. You haven't seen 6 a.m. in two weeks, and you haven't missed it.
+B — the full inbox. Everybody who said "let's circle back after the holidays" meant tomorrow.
+
+Which one are you dreading more? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
 ## Open — needs Glenn
 
 1. **OpenAI key for `fable`** — the only thing between Meet Pip and Friday 08:00.

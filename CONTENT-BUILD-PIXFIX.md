@@ -2727,6 +2727,171 @@ Order: https://pixfixstudio.com/order.html
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-20 — entries 28 Dec–3 Jan.** Every picture is a named file in `media_assets` under `studio-canon/`, and every one was opened on 20 Dec. `bea-mercer/three-quarter-right` and `pip-whittaker/right-profile` have never appeared in this file before; nothing else repeats inside 14 days. **Dottie Raines is left out: the sneakers carry a mark that reads as the Nike swoosh** (seen in `rear-three-quarter-left-ddb82bcb.png` and `left-profile-c3f4884d.png`; the second is slide 3 of the 21 Dec carousel, already scheduled). Saucer is left out: its set is mixed (handoff on the 10 Dec row). No reel this week: see Wednesday.
+
+## MON 28 DEC 12:00 · CAROUSEL 5 slides · Three details that have to survive the turn
+**PixFix styling.** Library assets only. Three characters, one angle each. **The cover says three, and slides 2, 3 and 4 are the three.** All three pictures opened 20 Dec and every detail named below is visible in the frame.
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | TYPE ONLY. PixFix white with the PixFix rule | THREE DETAILS THAT HAVE TO SURVIVE THE TURN |
+| 2 | `studio-canon/bea-mercer/three-quarter-right-f15ee288.png` | One rain boot, one sneaker. Every angle has to remember which foot is which. This is Bea Mercer. |
+| 3 | `studio-canon/pip-whittaker/right-profile-99dfa81b.png` | A satchel, a map and a compass, all still there in profile. This is Pip Whittaker. |
+| 4 | `studio-canon/kaito-mochi/rear-three-quarter-left-ccdcb02c.png` | The apron ties in a bow at the back. Turn around and it has to be there. This is Kaito Mochi. |
+| 5 | PixFix brand card | Every set has eight angles plus the full sheet. From $129. |
+
+**CAPTION (Facebook)**
+```
+Turning a character is easy to get almost right. The details are where it goes wrong.
+
+Bea Mercer wears one rain boot and one sneaker, and every angle has to remember which foot is which. Pip Whittaker carries a satchel with a map and a compass. Kaito Mochi's apron ties in a bow at the back.
+
+Three characters, three details that have to survive the turn.
+
+Every PixFix set has eight angles plus the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## TUE 29 DEC 17:00 · STATIC — Turnaround of the week — the left profile
+**PixFix styling.** Library assets only. `studio-canon/moxie-bell/left-profile-f6f78a73.png`, full bleed.
+
+**HEADLINE:** EVERY CURL,<br>FROM THE SIDE.
+
+**CAPTION (Facebook)**
+```
+From the front, you see the face. From the side, you see how much hair there really is.
+
+A profile shows the shape of the whole character: the curls, the bow, the bunny bag, all of it from the side.
+
+Every PixFix set has both profiles, left and right.
+
+This is Moxie Bell, left profile.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## WED 30 DEC 12:00 · CAROUSEL 5 slides · Starting something new in 2027?
+**PixFix styling.** Library assets only. One character: Bree. **No count on the cover.** All four pictures opened 20 Dec. This slot is a carousel and not the usual Wednesday reel, because PixFix narration cannot render until the ElevenLabs invoice is settled (handoff on the 23 Dec reel row).
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | `studio-canon/bree/master-reference-864f8458.png` | STARTING SOMETHING NEW IN 2027? START WITH ONE PICTURE. |
+| 2 | `studio-canon/bree/front-b736f868.png` | You send one picture. We build the front from it, square on. |
+| 3 | `studio-canon/bree/right-profile-44e10697.png` | Then the side. |
+| 4 | `studio-canon/bree/rear-e0c463b2.png` | Then the back, stripes and suspenders included. |
+| 5 | PixFix brand card | Eight angles plus the full sheet. No watermark. From $129. |
+
+**CAPTION (Facebook)**
+```
+New comic, new game, new book. Whatever you're starting in 2027, your character only needs one picture to get going.
+
+You send it. We build the front, the sides, the back and the angles in between, so the character is ready before page one is.
+
+This is Bree. Eight angles plus the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## THU 31 DEC 12:00 · COMMENT POLL — Finish one, or start one?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **FINISH THE ONE I HAVE**. Right half: letter **B** above **START A NEW ONE**. Nothing else on the card.
+
+**Poll options:** `A — Finish the one I have` · `B — Start a new one`
+
+**CAPTION (Facebook)**
+```
+Last question of the year for anyone with an original character. What's the plan for 2027?
+
+A — finish the one I have. They've waited long enough.
+B — start a new one. There's already a sketch.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## FRI 1 JAN 17:00 · STATIC — Turnaround of the week — the three-quarter right
+**PixFix styling.** Library assets only. `studio-canon/ollie-quibble/three-quarter-right-1a1a39b7.png`, full bleed.
+
+**HEADLINE:** A QUARTER TURN,<br>NOTHING LOST.
+
+**CAPTION (Facebook)**
+```
+Happy New Year from PixFix Studio.
+
+Turn Ollie a quarter of the way and everything has to come along: the dinosaur shirt, the loose shoelaces, the stuffed bunny, even the snack.
+
+This is Ollie Quibble, three-quarter right.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## SAT 2 JAN 12:00 · COMMENT POLL — Hero or villain?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **THE HERO**. Right half: letter **B** above **THE VILLAIN**. Nothing else on the card.
+
+**Poll options:** `A — The hero` · `B — The villain`
+
+**CAPTION (Facebook)**
+```
+Quick one for anyone with an original character. Which one is more fun to design?
+
+A — the hero. Everybody has to root for them, so every detail counts.
+B — the villain. Better coat. Better entrance.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 3 JAN 17:00 · STATIC — Turnaround of the week — the back
+**PixFix styling.** Library assets only. `studio-canon/spel/rear-99417231.png`, full bleed.
+
+**HEADLINE:** THE BACK IS PART<br>OF THE CHARACTER.
+
+**CAPTION (Facebook)**
+```
+Nobody pictures their character from the back. Then the story has them walk out of a room.
+
+The antennae, the shirt, the pockets on the jeans: all of it has to be there when they turn around.
+
+Every PixFix set has it.
+
+This is Spel, from the back.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
 ## Open — needs Glenn
 
 1. **Delete the Wed "winner delivered" post** from PixFix FB and IG. It states a winner who does
