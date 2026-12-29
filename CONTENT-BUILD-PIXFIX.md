@@ -2892,6 +2892,219 @@ Order: https://pixfixstudio.com/order.html
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-27 (fired late, Tue 29 Dec 18:10 ET) — entries 4–12 Jan.** Every picture is a named file in `media_assets` under `studio-canon/`, and every one was opened on 29 Dec from the Studio cache at `content-kit/pixfix/canon/<slug>/`. Every detail named below is visible in the frame. Picks favor the files that have gone longest unused. No file repeats inside 14 days, and no character appears twice inside 4 days. Left out: Dottie Raines (the sneaker mark), Saucer (mixed set), Tank Bramble (all eight angles ran on 6 Dec and the 23 Dec reel is still held), and the Craggers (UGH canon, not demo characters). **No reel this window.** The 23 Dec reel is still `planned/glenn` behind the ElevenLabs invoice, so the Wednesday slot is a carousel again, the same as 30 Dec.
+
+## MON 4 JAN 12:00 · CAROUSEL 4 slides · Max, all the way around
+**PixFix styling.** Library assets only. One character: Max. **No count on the cover.** All three pictures opened 29 Dec.
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | `studio-canon/max/master-reference-acf5d302.png` | ONE CHARACTER. EVERY SIDE. |
+| 2 | `studio-canon/max/right-profile-5415ed40.png` | From the side: the orange trim, the pocket on the sleeve, the boots. |
+| 3 | `studio-canon/max/rear-bc6c49f4.png` | From the back: both antennae, and the orange stripes running all the way down. |
+| 4 | PixFix brand card | Eight angles plus the full sheet. No watermark. From $129. |
+
+**CAPTION (Facebook)**
+```
+This is Max. Blue, big-eyed, and very serious about his flight suit.
+
+From the front you get the name patch. From the side, the orange trim and the pocket on the sleeve. From the back, both antennae and the orange stripes running all the way down to the boots.
+
+Every PixFix set has eight angles plus the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## TUE 5 JAN 17:00 · STATIC — Turnaround of the week — the right profile
+**PixFix styling.** Library assets only. `studio-canon/kaito-mochi/right-profile-beaa4d49.png`, full bleed.
+
+**HEADLINE:** THE BAG STAYS<br>ON THE SHOULDER.
+
+**CAPTION (Facebook)**
+```
+Kaito Mochi's ramen bag rides on one shoulder. Turn him to the side and it has to still be there.
+
+In profile you can see all of it: the cat ears, the hoodie under the apron, the fingerless gloves and the bag on its strap.
+
+Every PixFix set has both profiles, left and right.
+
+This is Kaito Mochi, right profile.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## WED 6 JAN 12:00 · CAROUSEL 5 slides · Three small things that make the character
+**PixFix styling.** Library assets only. Three characters, one angle each. **The cover says three, and slides 2, 3 and 4 are the three.** All three pictures opened 29 Dec. This slot is a carousel and not the usual Wednesday reel (see the note above).
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | TYPE ONLY. PixFix white with the PixFix rule | THREE SMALL THINGS THAT MAKE THE CHARACTER |
+| 2 | `studio-canon/pip-whittaker/three-quarter-left-29fd1c75.png` | A green bandana, a satchel, and a rolled-up map sticking out of it. This is Pip Whittaker. |
+| 3 | `studio-canon/bea-mercer/front-21aaaa5e.png` | A star on her cheek, a bandage on her knee, and a raccoon under one arm. This is Bea Mercer. |
+| 4 | `studio-canon/mabel-mayhew/three-quarter-left-93975fc8.png` | A pink cardigan with two buttons, and a gold tag on the collar. This is Mabel Mayhew. |
+| 5 | PixFix brand card | Every PixFix set keeps them on every angle. From $129. |
+
+**CAPTION (Facebook)**
+```
+Small things are what make a character theirs.
+
+Pip Whittaker wears a green bandana and carries a satchel with a rolled-up map sticking out of the top. Bea Mercer has a star on her cheek, a bandage on her knee, and a stuffed raccoon under one arm. Mabel Mayhew wears a pink cardigan and a gold tag on her collar.
+
+Three characters, three small things, kept on every angle.
+
+Every PixFix set has eight angles plus the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## THU 7 JAN 12:00 · COMMENT POLL — One character, or a whole cast?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **JUST ONE**. Right half: letter **B** above **A WHOLE CAST**. Nothing else on the card.
+
+**Poll options:** `A — Just one` · `B — A whole cast`
+
+**CAPTION (Facebook)**
+```
+Quick one for anyone with an original character. How many are you working with?
+
+A — just one. One character, and they get all the attention.
+B — a whole cast. Friends, rivals, a sidekick, and somebody's grandmother.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## FRI 8 JAN 17:00 · STATIC — Turnaround of the week — the three-quarter right
+**PixFix styling.** Library assets only. `studio-canon/bree/three-quarter-right-7959d9f5.png`, full bleed.
+
+**HEADLINE:** THE CURL ON TOP<br>COMES TOO.
+
+**CAPTION (Facebook)**
+```
+Turn Bree a quarter of the way and every detail has to come along: the blue curl on top, the striped shirt with the name on it, the green suspenders.
+
+Every PixFix set has both three-quarter views, left and right.
+
+This is Bree, three-quarter right.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## SAT 9 JAN 12:00 · COMMENT POLL — Does the sidekick talk?
+**FB comment poll.** PixFix styling, A/B split card on white.
+
+**Card:** TYPE ONLY. PixFix white, split down the middle with the PixFix rule. Left half: letter **A** above **THE SIDEKICK TALKS**. Right half: letter **B** above **JUST A LOOK**. Nothing else on the card.
+
+**Poll options:** `A — The sidekick talks` · `B — Just a look`
+
+**CAPTION (Facebook)**
+```
+Quick one for anyone with an original character. Does the sidekick talk?
+
+A — yes. Somebody has to say what everyone's thinking.
+B — no. Just a look. The look says enough.
+
+Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 10 JAN 17:00 · STATIC — Turnaround of the week — the front
+**PixFix styling.** Library assets only. `studio-canon/ollie-quibble/front-06b44130.png`, full bleed.
+
+**HEADLINE:** STRAIGHT ON,<br>CRUMBS AND ALL.
+
+**CAPTION (Facebook)**
+```
+The front view is where everybody starts. It's also where every detail gets checked.
+
+Ollie Quibble, straight on: the dinosaur shirt, the bandage on one knee, the untied red sneaker, the bunny held by one ear, and the crumbs on the way down.
+
+Every PixFix set starts with the front.
+
+This is Ollie Quibble, from the front.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## MON 11 JAN 12:00 · CAROUSEL 4 slides · Not every character is a person
+**PixFix styling.** Library assets only. One character: Brenda. **No count on the cover.** All three pictures opened 29 Dec. The master reference sits on its own dark gray background; the other two are cutouts.
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | `studio-canon/brenda-fftt/master-reference-62af97ba.png` | NOT EVERY CHARACTER IS A PERSON. |
+| 2 | `studio-canon/brenda-fftt/three-quarter-right-e8bad1dc.png` | A party hat, a streamer and three letters. The three-quarter view has to keep all of it. |
+| 3 | `studio-canon/brenda-fftt/left-profile-911b3c8a.png` | From the side, the letters curve around with the balloon. That's the hard part. |
+| 4 | PixFix brand card | People, pets, aliens, balloons. Eight angles plus the full sheet. From $129. |
+
+**CAPTION (Facebook)**
+```
+Not every character is a person. This is Brenda, a pink balloon in a party hat.
+
+Turning a round character is harder than it looks. The hat has to tilt the same way, the streamer has to wrap the same way, and the HBD on the front has to curve with the balloon as it turns.
+
+People, pets, aliens, balloons: every PixFix set has eight angles plus the full sheet.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
+## TUE 12 JAN 17:00 · STATIC — Turnaround of the week — the right profile
+**PixFix styling.** Library assets only. `studio-canon/spel/right-profile-69905a91.png`, full bleed.
+
+**HEADLINE:** SAME GLASSES,<br>FROM THE SIDE.
+
+**CAPTION (Facebook)**
+```
+Glasses are one of the hardest things to turn. From the front they're two circles. From the side they're a frame and an arm.
+
+Spel's glasses hold up from every angle, and so do the antennae, the teal shirt and the matching sneakers.
+
+Every PixFix set has both profiles, left and right.
+
+This is Spel, right profile.
+
+Nine files. No watermark. From $129.
+
+Order: https://pixfixstudio.com/order.html
+```
+**IG last line:** `pixfixstudio.com/order.html — link in bio.`
+
+---
+
 ## Open — needs Glenn
 
 1. **Delete the Wed "winner delivered" post** from PixFix FB and IG. It states a winner who does

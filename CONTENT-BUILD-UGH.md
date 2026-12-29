@@ -2919,6 +2919,191 @@ Which one are you dreading more? Comment A or B.
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-27 (fired late, Tue 29 Dec 18:10 ET) — entries 4–12 Jan.** UGH has a row on every day. **All nine are type-only cards this window.** Six moments in `ugh_moment_pool` are past the 90-day lock with approved pictures (`snack-explosion-in-the-back-seat`, `someone-is-sitting-in-your-assigned-seat`, `returned-to-a-car-with-the-window-left-open`, `pet-ate-the-food-meant-for-guests`, `group-photo-taken-while-you-re-mid-chew`, `sprinkler-soaks-the-delivered-package`), but this run could not open any of them: the `media-library` bucket is private, no copy is on disk, and the only route to the bytes (`stage-post.js`) copies them to the public bucket, which is a publishing step. A caption written over a picture nobody has looked at is what this file forbids, so they are held for a run that can view them. No UGH reel: the narrator key is still the blocker. Every row is `automation`, which is who has been posting UGH polls and question posts all month.
+
+## MON 4 JAN 11:00 · QUESTION POST — How's the first day back going
+**TYPE ONLY — no photograph.** UGH styling. Push Through It band (red).
+
+**HEADLINE:** FIRST MONDAY BACK.<br>HOW'S IT GOING?
+
+**CAPTION (Facebook)**
+```
+First Monday back after the holidays.
+
+The alarm went off. The coffee helped a little. Somebody already asked if you had a nice break, and you said yes before you could remember most of it.
+
+How's the first day back going? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## TUE 5 JAN 12:00 · COMMENT POLL — THE GYM vs THE LEFTOVERS
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE GYM**, letter **B** above **THE LEFTOVERS**. Nothing else on the card.
+
+**Poll options:** `A — The gym` · `B — The leftovers`
+
+**HEADLINE:** WHO'S WINNING<br>THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+Five days into the new year.
+
+A — the gym. You signed up on the first. You've been once. Parking took longer than the workout.
+B — the leftovers. There are still cookies in the house, and they are not going to eat themselves.
+
+Who's winning this week? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## WED 6 JAN 11:00 · QUESTION POST — What did you say no to this week
+**TYPE ONLY — no photograph.** UGH styling. Express Yourself band (purple).
+
+**HEADLINE:** WHAT DID YOU SAY<br>NO TO THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+Not the big stuff. The small no.
+
+The extra meeting. The favor you didn't have room for. The plan you didn't have the energy for, and didn't fake it.
+
+What did you say no to this week? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## THU 7 JAN 12:00 · COMMENT POLL — THE TREE ON THE CURB vs THE LIGHTS STILL UP
+**FB comment poll. TYPE ONLY.** UGH styling, red divider. Push Through It band (red).
+
+**Card:** letter **A** above **THE TREE ON THE CURB**, letter **B** above **THE LIGHTS STILL UP**. Nothing else on the card.
+
+**Poll options:** `A — The tree on the curb` · `B — The lights still up`
+
+**HEADLINE:** WHICH ONE IS AT<br>YOUR HOUSE?
+
+**CAPTION (Facebook)**
+```
+The holidays are over. The decorations didn't get the memo.
+
+A — the tree on the curb. It's out there. It's shedding. The truck hasn't come yet.
+B — the lights still up. You'll take them down this weekend. You said that last weekend too.
+
+Which one is at your house right now? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## FRI 8 JAN 11:00 · QUESTION POST — Who made you laugh this week
+**TYPE ONLY — no photograph.** UGH styling. Laugh Through It band (orange).
+
+**HEADLINE:** WHO MADE YOU<br>LAUGH THIS WEEK?
+
+**CAPTION (Facebook)**
+```
+First full week of the year, done.
+
+Somebody made it easier. The coworker with the perfect reaction. The kid who said something nobody can repeat at dinner. The friend who sent the video at exactly the right time.
+
+Who made you laugh this week? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## SAT 9 JAN 12:00 · COMMENT POLL — THE GROCERY RUN vs THE LAUNDRY PILE
+**FB comment poll. TYPE ONLY.** UGH styling, red divider. Push Through It band (red).
+
+**Card:** letter **A** above **THE GROCERY RUN**, letter **B** above **THE LAUNDRY PILE**. Nothing else on the card.
+
+**Poll options:** `A — The grocery run` · `B — The laundry pile`
+
+**HEADLINE:** WHICH ONE ARE YOU<br>DOING FIRST?
+
+**CAPTION (Facebook)**
+```
+Saturday. The list is long and the energy is short.
+
+A — the grocery run. The fridge has a jar of pickles and half a lemon. That's it.
+B — the laundry pile. It has its own chair now.
+
+Which one are you doing first? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## SUN 10 JAN 11:00 · QUESTION POST — What are you looking forward to this month
+**TYPE ONLY — no photograph.** UGH styling. Grow Through It band (blue).
+
+**HEADLINE:** WHAT ARE YOU LOOKING<br>FORWARD TO THIS MONTH?
+
+**CAPTION (Facebook)**
+```
+January has a reputation. Long, cold, and nothing on the calendar.
+
+So put something on it. A dinner. A trip. A movie you've been waiting for. A Saturday with no plans at all.
+
+What are you looking forward to this month? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
+## MON 11 JAN 12:00 · COMMENT POLL — THE SNOOZE BUTTON vs THE COLD FLOOR
+**FB comment poll. TYPE ONLY.** UGH styling, orange divider. Laugh Through It band (orange).
+
+**Card:** letter **A** above **THE SNOOZE BUTTON**, letter **B** above **THE COLD FLOOR**. Nothing else on the card.
+
+**Poll options:** `A — The snooze button` · `B — The cold floor`
+
+**HEADLINE:** WHICH ONE GETS YOU<br>ON A MONDAY?
+
+**CAPTION (Facebook)**
+```
+Monday morning in January.
+
+A — the snooze button. Nine more minutes. Then nine more. Then you're out the door with your hair still wet.
+B — the cold floor. You're up, you're on time, and your feet will never forgive you.
+
+Which one gets you on a Monday? Comment A or B.
+```
+**IG last line:** `Comment A or B.`
+
+---
+
+## TUE 12 JAN 11:00 · QUESTION POST — What are you learning right now
+**TYPE ONLY — no photograph.** UGH styling. Express Yourself band (purple).
+
+**HEADLINE:** WHAT ARE YOU<br>LEARNING RIGHT NOW?
+
+**CAPTION (Facebook)**
+```
+It doesn't have to be impressive.
+
+Guitar from videos. A new job. How to cook one thing really well. How to be patient with somebody who is not making it easy.
+
+What are you learning right now? Tell us below.
+
+UGH happens. We still show up.
+```
+**IG last line:** `UGH happens. We still show up.`
+
+---
+
 ## Open — needs Glenn
 
 1. **OpenAI key for `fable`** — the only thing between Meet Pip and Friday 08:00.

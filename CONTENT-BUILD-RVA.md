@@ -3057,6 +3057,241 @@ We check Richmond fares every morning: https://rvacheapflights.com/deals
 
 ---
 
+★ **SUNDAY REVIEW 2026-12-27 (fired late, Tue 29 Dec 18:10 ET) — entries 4–12 Jan.** Eight photographs, all named files in `media_assets`, all opened on 29 Dec from `content-kit/rva/dest-thumbs/`. Four have never appeared in this file (`LAS_WIN`, `BOS_SPR`, `BNA_SPR`, `ORD_SPR`); `CDG_SPR_cherry-blossoms.jpg` is the one the 20 Dec review held for a later spring post; the other three last ran in October. Left out after viewing: `TPA_WIN_ybor-city-winter.jpg`, which has a garbled sign reading "YOOR CITY LIGHTS". No fares anywhere. `/deals` returned 200 on 29 Dec. Story polls are Monday, Friday and Monday; the `.txt` for each is in `content-kit/out/drive`, and the backgrounds are the Producer's.
+
+## MON 4 JAN 07:30 · STORY POLL — THE FIRST TRIP *(Instagram only)*
+- **Question:** First trip of 2027: somewhere warm, or somewhere new?
+- **A:** Somewhere warm · **B:** Somewhere new
+- **Background:** title **THE FIRST TRIP**, line **Warm, or new?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## MON 4 JAN 18:00 · REEL 30s — Destination review: Las Vegas
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **43 spoken words. 30s allows 69.** Lines are the Las Vegas winter and spring entries in `DESTINATION-LINES.md`, verbatim or cut down. Picture opened 29 Dec: a sunny promenade along a fountain lake, tall palms, hotel towers, and people in coats and jackets, with no readable text. It goes on the winter beat, because the coats match a cool, sunny winter line. Nothing names a hotel.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–8s | Navy type card | LAS VEGAS | `Vegas is cool and sunny in winter.` |
+| 8–16s | `rva/heroes/LAS_WIN_sunny Strip promenade.jpg`, slow pan | COOL AND SUNNY | `The shows, the food and the lights don't care about the season.` |
+| 16–23s | Navy type card | THEN SPRING | `Spring is warm without the summer heat. Pool season starts back up in March.` |
+| 23–30s | RVA brand card | WE CHECK RIC EVERY MORNING | `It is one of twenty-three places we watch from Richmond, every morning.` |
+
+**CAPTION (Facebook)**
+```
+Vegas is cool and sunny in winter. The shows, the food and the lights don't care about the season.
+
+Spring is warm without the summer heat, and pool season starts back up in March.
+
+It is one of 23 destinations we watch from Richmond.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## TUE 5 JAN 12:00 · CAROUSEL 5 cards — Three places that get quieter in January
+Navy type cards, orange rule, with no photographs. **The cover says three, and cards 2, 3 and 4 are the three.** Lines are the New York, Orlando and Lisbon winter entries in `DESTINATION-LINES.md`, verbatim or cut down. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE PLACES THAT GET QUIETER IN JANUARY |
+| 2 | Navy type card | New York is the holiday windows in December. Then a quiet, easier January. |
+| 3 | Navy type card | Orlando is mild in winter, in the seventies, and January is quiet. |
+| 4 | Navy type card | Lisbon is mild and quiet in winter. The trams and the viewpoints are all yours. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+The holidays are over, and some places get a lot quieter.
+
+New York settles into a quiet, easier January once the holiday windows come down. Orlando is mild, in the seventies, and January is quiet. And Lisbon is mild and quiet in winter, with the trams and the viewpoints all yours.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## WED 6 JAN 19:00 · QUESTION POST — What trip do you keep saying you'll take
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** WHAT TRIP DO YOU KEEP<br>SAYING YOU'LL TAKE?
+
+**CAPTION (Facebook)**
+```
+Everybody has one. The trip that comes up every year and somehow never gets booked.
+
+The friend you keep promising to visit. The city you've had saved for five years. The beach you always say "next year" about.
+
+What trip do you keep saying you'll take? Tell us below.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## THU 7 JAN 12:30 · REEL 20s — Two cities worth the cold
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **35 spoken words. 20s allows 46.** **Type cards only, no photographs.** Lines are the Paris and London winter entries in `DESTINATION-LINES.md`, verbatim or cut down. **The cover says two, and cards 2 and 3 are the two.**
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–4s | Navy type card | TWO CITIES WORTH THE COLD | `Two cities worth the cold.` |
+| 4–10s | Navy type card | PARIS | `Paris is gray, quiet and cozy in winter. Shorter museum lines.` |
+| 10–16s | Navy type card | LONDON | `London is short days and bright lights. West End shows, and pubs with fires.` |
+| 16–20s | RVA brand card | CHECKED EVERY MORNING | `We check both every morning.` |
+
+**CAPTION (Facebook)**
+```
+Two cities worth the cold.
+
+Paris is gray, quiet and cozy in winter, with shorter museum lines. London is short days and bright lights: West End shows, and pubs with fires.
+
+We track 23 destinations out of Richmond, these two included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## FRI 8 JAN 08:00 · STORY POLL — THE THREE-DAY WEEKEND *(Instagram only)*
+- **Question:** MLK weekend is coming up: drive somewhere, or fly somewhere?
+- **A:** Drive · **B:** Fly
+- **Background:** title **THE THREE-DAY WEEKEND**, line **Drive, or fly?**
+
+★ Posted by hand. GHL cannot post an Instagram Story. (Monday 18 Jan 2027 is Martin Luther King Jr. Day.)
+
+---
+
+## FRI 8 JAN 17:30 · LOCAL IDENTITY — First week done, Richmond
+**Navy type card, orange rule, with no photograph.** No fares anywhere.
+
+**HEADLINE:** FIRST WEEK DONE,<br>RICHMOND.
+
+**CAPTION (Facebook)**
+```
+The first week of the year is done, Richmond.
+
+The decorations are mostly down. The tree is out on the curb. Somebody on your street still has their lights up, and honestly, good for them.
+
+The weekend is right there. Go get it.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SAT 9 JAN 10:00 · ROUTE CHECK — Miami in January
+★ Route Check holds the Saturday 10:00 slot. No fare anywhere.
+
+**Picture:** `rva/heroes/MIA_WIN_vizcaya-gardens.jpg`. Opened 29 Dec: a cream villa with a tile roof on the water, palms, hedges, café umbrellas and a small boat on the bay, with no readable text. The caption does not name the house.
+
+**HEADLINE:** MIAMI<br>IN JANUARY
+
+**CAPTION (Facebook)**
+```
+Winter is why people go to Miami. Dry, sunny, and in the mid-seventies.
+
+And spring keeps it going: warm, dry and bright, the last good stretch before the summer humidity.
+
+We track 23 destinations out of Richmond, Miami included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## SUN 10 JAN 19:00 · CAROUSEL 5 cards — Three beaches at their best right now
+**The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Aruba, Turks & Caicos and Cancún winter entries in `DESTINATION-LINES.md`, verbatim or cut down. Turks & Caicos drops "Grace Bay", because the picture is a different shore. All three pictures opened 29 Dec, with no readable text in frame. Nothing names a hotel or a beach. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE BEACHES AT THEIR BEST RIGHT NOW |
+| 2 | `rva/heroes/AUA_WIN_palm-beach.jpg` | Winter is Aruba's high season. Dry, breezy, mid-eighties, and it barely rains. |
+| 3 | `rva/heroes/PLS_WIN_chalk-sound.jpg` | Turks and Caicos is dry and breezy in winter. Low eighties, and the water at its clearest. |
+| 4 | `rva/heroes/CUN_WIN_mayan-riviera-sunset.jpg` | Winter is Cancún's best weather. Dry, sunny, low eighties, and the sea is calm and clear. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Three beaches at their best right now.
+
+Winter is Aruba's high season: dry, breezy, mid-eighties, and it barely rains. Turks and Caicos is dry and breezy too, in the low eighties, with the water at its clearest. And winter is Cancún's best weather, with a calm, clear sea.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## MON 11 JAN 07:30 · STORY POLL — THE ARRIVAL *(Instagram only)*
+- **Question:** Land early and get the whole first day, or land late and sleep in?
+- **A:** Land early · **B:** Sleep in
+- **Background:** title **THE ARRIVAL**, line **Land early, or sleep in?**
+
+★ Posted by hand. GHL cannot post an Instagram Story.
+
+---
+
+## MON 11 JAN 18:00 · REEL 30s — Destination review: Boston
+**RVA styling.** Segoe UI Black, RVA logo, navy/orange. Never the UGH font. No fare anywhere. **36 spoken words. 30s allows 69.** Lines are the Boston winter and spring entries in `DESTINATION-LINES.md`, verbatim or cut down. The spring line drops "the Public Garden in bloom by May" so nothing names the place in the picture. Picture opened 29 Dec: a park in bloom with tulips along a pond, a swan boat, a footbridge and towers behind, with no readable text. It goes on the spring beat only, because the flowers do not match a winter line.
+
+| Time | Picture | On screen | Say |
+|---|---|---|---|
+| 0–8s | Navy type card | BOSTON | `Boston goes indoors in winter.` |
+| 8–15s | Navy type card | MUSEUMS AND OYSTER BARS | `Museums, oyster bars and North End kitchens carry the season.` |
+| 15–23s | `rva/heroes/BOS_SPR_public-garden.jpg`, slow pan | THEN SPRING | `Boston wakes up in spring. Cool mornings and long light.` |
+| 23–30s | RVA brand card | WE CHECK RIC EVERY MORNING | `It is one of twenty-three places we watch from Richmond, every morning.` |
+
+**CAPTION (Facebook)**
+```
+Boston goes indoors in winter. Museums, oyster bars and North End kitchens carry the season.
+
+Then Boston wakes up in spring, with cool mornings and long light.
+
+It is one of 23 destinations we watch from Richmond.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
+## TUE 12 JAN 12:00 · CAROUSEL 5 cards — Three more spring trips to start watching
+**The cover says three, and cards 2, 3 and 4 are the three.** Lines are the Nashville, Chicago and Paris spring entries in `DESTINATION-LINES.md`, cut down to what each picture shows (Nashville drops the rooftops, Chicago drops the lakefront, Paris drops the chestnut trees and cafés). All three pictures opened 29 Dec, with no readable text in frame. Nothing names a building or a park. No fares anywhere. **No painted buttons.**
+
+| Card | Picture | Text |
+|---|---|---|
+| 1 | Navy type card | THREE MORE SPRING TRIPS TO START WATCHING |
+| 2 | `rva/heroes/BNA_SPR_parthenon-blossoms.jpg` | Nashville warms up fast in spring. The patios come back, and so do the crowds. |
+| 3 | `rva/heroes/ORD_SPR_millennium-park.jpg` | Chicago warms up slowly, then all at once. Patios open again. |
+| 4 | `rva/heroes/CDG_SPR_cherry-blossoms.jpg` | Paris is what the postcards promise in spring. |
+| 5 | RVA brand card | We track 23 destinations out of Richmond, these three included. |
+
+**CAPTION (Facebook)**
+```
+Three more spring trips to start watching.
+
+Nashville warms up fast in spring, and the patios come back. Chicago warms up slowly, then all at once. And Paris in spring is what the postcards promise.
+
+We track 23 destinations out of Richmond, these three included.
+
+We check Richmond fares every morning: https://rvacheapflights.com/deals
+```
+**IG last line:** `We check Richmond fares every morning: rvacheapflights.com/deals — link in bio`
+
+---
+
 ## Open — needs Glenn
 
 1. **The newsletter subscribe URL.** It appears in every destination review. Not inventing one — `rvacheapflights.com/deals` is the deals page, not a signup.
